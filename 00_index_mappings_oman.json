@@ -1,0 +1,87 @@
+{
+  "cdr-oman-2025.09": {
+    "mappings": {
+      "properties": {
+        "call_id": { "type": "keyword" },
+        "timestamp": { "type": "date" },
+        "caller": { "type": "keyword" },
+        "callee": { "type": "keyword" },
+        "city": { "type": "keyword" },
+        "governorate_name": { "type": "keyword" },
+        "governorate_iso": { "type": "keyword" },
+        "location": { "type": "geo_point" },
+        "call_type": { "type": "keyword" },
+        "duration_sec": { "type": "integer" },
+        "amount": { "type": "float" },
+        "serving_tower_id": { "type": "keyword" },
+        "call_status": { "type": "keyword" },
+        "signal_strength": { "type": "integer" }
+      }
+    },
+    "_note": "call_status, signal_strength, serving_tower_id, and location are enrichments added on top of the original calls_oman_full.csv columns, which are all preserved as-is. serving_tower_id is randomly assigned within the call's city -- with 5000 calls spread across thousands of towers, per-tower call volume is very sparse. Aggregate by city or governorate_name for meaningful CDR-level volume; use the perf-metrics-oman and protocol-signaling-oman indices for reliable tower-level granularity."
+  },
+
+  "towers-oman": {
+    "mappings": {
+      "properties": {
+        "tower_id": { "type": "keyword" },
+        "city": { "type": "keyword" },
+        "governorate_name": { "type": "keyword" },
+        "governorate_iso": { "type": "keyword" },
+        "location": { "type": "geo_point" },
+        "vendor": { "type": "keyword" },
+        "capacity_channels": { "type": "integer" },
+        "install_date": { "type": "date" },
+        "monitored": { "type": "boolean" }
+      }
+    },
+    "_note": "All 5,000 original towers are preserved. 'monitored' is true for the 15 towers (one per busiest city by call volume) that have corresponding hourly performance and protocol-signaling data. location is the original city-level lat/lon with a small random jitter applied so towers in the same city don't stack on top of each other on a map."
+  },
+
+  "users-oman": {
+    "mappings": {
+      "properties": {
+        "user_id": { "type": "keyword" },
+        "phone": { "type": "keyword" },
+        "city": { "type": "keyword" },
+        "governorate_name": { "type": "keyword" },
+        "governorate_iso": { "type": "keyword" },
+        "location": { "type": "geo_point" }
+      }
+    }
+  },
+
+  "perf-metrics-oman": {
+    "mappings": {
+      "properties": {
+        "metric_id": { "type": "keyword" },
+        "timestamp": { "type": "date" },
+        "tower_id": { "type": "keyword" },
+        "city": { "type": "keyword" },
+        "governorate_name": { "type": "keyword" },
+        "cpu_usage_pct": { "type": "float" },
+        "memory_usage_pct": { "type": "float" },
+        "signal_strength_dbm": { "type": "integer" },
+        "throughput_mbps": { "type": "float" },
+        "packet_loss_pct": { "type": "float" }
+      }
+    },
+    "_note": "New synthetic dataset, hourly, covering only the 15 monitored towers over the final 14 days of the data window (2025-09-17 to 2025-09-30)."
+  },
+
+  "protocol-signaling-oman": {
+    "mappings": {
+      "properties": {
+        "session_id": { "type": "keyword" },
+        "message_type": { "type": "keyword" },
+        "tower_id": { "type": "keyword" },
+        "city": { "type": "keyword" },
+        "timestamp": { "type": "date" },
+        "response_time_ms": { "type": "integer" },
+        "cause_code": { "type": "integer" },
+        "cause_description": { "type": "keyword" }
+      }
+    },
+    "_note": "New synthetic dataset, same 15 monitored towers and 14-day window as perf-metrics-oman. Session chains: session_setup -> session_response -> session_release."
+  }
+}

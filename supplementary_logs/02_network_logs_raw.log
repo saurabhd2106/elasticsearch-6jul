@@ -1,0 +1,1327 @@
+Jun 21 06:32:27 host-mct-0231 netagent: INFO Link flapping detected on backhaul interface
+2026-06-21 06:26:15 INFO [MCT-0078] Signal degradation detected, level -104dBm
+2026-06-21 06:13:18 INFO [MCT-0294] Heartbeat received, status nominal
+2026-06-21 06:07:06 INFO [MCT-0294] Packet loss detected: 10%
+2026-06-21 06:47:49 INFO [MCT-0294] Temperature threshold exceeded: 52C
+2026-06-21 07:08:40 WARN [MCT-0231] Heartbeat received, status nominal
+2026-06-21 07:04:34 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-06-21 08:35:45 INFO [MCT-0356] Packet loss detected: 14%
+2026-06-21 08:58:27 INFO [MCT-0231] Authentication failure from unknown client
+2026-06-21 08:08:18 INFO [MCT-0078] Signal degradation detected, level -65dBm
+2026-06-21 09:04:10 INFO [MCT-0412] Packet loss detected: 12%
+2026-06-21 09:11:00 INFO [MCT-0187] High CPU utilization detected: 84%
+2026-06-21 09:33:16 INFO [MCT-0078] High CPU utilization detected: 85%
+2026-06-21 09:34:15 INFO [MCT-0231] Configuration reload completed
+2026-06-21 09:52:13 INFO [MCT-0187] Signal degradation detected, level -74dBm
+2026-06-21 09:56:35 INFO [MCT-0078] Configuration reload completed
+MCT-0078 High CPU utilization detected: 57% ...truncated
+Jun 21 10:42:55 host-mct-0412 netagent: WARN Heartbeat received, status nominal
+2026-06-21 11:13:52 INFO [MCT-0412] Temperature threshold exceeded: 72C
+2026-06-21 11:46:46 INFO [MCT-0187] Configuration reload completed
+2026-06-21 11:12:36 INFO [MCT-0187] Configuration reload completed
+2026-06-21 11:52:25 INFO [MCT-0187] High CPU utilization detected: 49%
+2026-06-21 11:25:06 WARN [MCT-0078] Configuration reload completed
+2026-06-21 11:07:52 INFO [MCT-0231] Signal degradation detected, level -107dBm
+2026-06-21 12:50:00 ERROR [MCT-0231] Heartbeat received, status nominal
+2026-06-21 12:48:36 WARN [MCT-0356] Configuration reload completed
+2026-06-21 12:44:17 INFO [MCT-0412] Heartbeat received, status nominal
+2026-06-21 12:32:56 WARN [MCT-0231] Configuration reload completed
+2026-06-21 12:09:22 INFO [MCT-0356] High CPU utilization detected: 64%
+2026-06-21 12:14:06 ERROR [MCT-0231] Link flapping detected on backhaul interface
+2026-06-21 13:38:09 INFO [MCT-0231] Packet loss detected: 13%
+Jun 21 13:43:19 host-mct-0078 netagent: INFO Link flapping detected on backhaul interface
+2026-06-21 14:51:58 WARN [MCT-0294] Heartbeat received, status nominal
+Jun 21 14:28:46 host-mct-0356 netagent: WARN Handover completed successfully
+2026-06-21 14:09:05 INFO [MCT-0294] Configuration reload completed
+2026-06-21 14:30:44 ERROR [MCT-0356] Temperature threshold exceeded: 50C
+2026-06-21 15:34:31 INFO [MCT-0412] High CPU utilization detected: 45%
+MCT-0078 Heartbeat received, status nominal ...truncated
+2026-06-21 15:23:35 INFO [MCT-0231] Configuration reload completed
+2026-06-21 15:18:29 INFO [MCT-0187] Packet loss detected: 7%
+2026-06-21 15:07:44 WARN [MCT-0187] Authentication failure from unknown client
+2026-06-21 16:37:04 INFO [MCT-0078] Configuration reload completed
+2026-06-21 16:00:36 WARN [MCT-0231] Authentication failure from unknown client
+2026-06-21 17:19:30 INFO [MCT-0078] Temperature threshold exceeded: 35C
+2026-06-21 17:56:41 INFO [MCT-0231] Configuration reload completed
+2026-06-21 17:56:29 INFO [MCT-0078] Link flapping detected on backhaul interface
+2026-06-21 17:17:05 INFO [MCT-0187] Configuration reload completed
+2026-06-21 17:52:47 ERROR [MCT-0187] Heartbeat received, status nominal
+2026-06-21 17:25:52 INFO [MCT-0078] Signal degradation detected, level -64dBm
+2026-06-21 18:23:38 WARN [MCT-0231] Temperature threshold exceeded: 53C
+2026-06-21 18:13:38 INFO [MCT-0231] Link flapping detected on backhaul interface
+Jun 21 19:36:02 host-mct-0412 netagent: INFO Handover completed successfully
+2026-06-21 19:22:48 INFO [MCT-0231] Authentication failure from unknown client
+2026-06-21 20:43:06 INFO [MCT-0078] Packet loss detected: 0%
+2026-06-21 20:30:37 WARN [MCT-0356] Signal degradation detected, level -97dBm
+MCT-0078 High CPU utilization detected: 83% ...truncated
+2026-06-21 21:46:38 INFO [MCT-0412] Temperature threshold exceeded: 43C
+Jun 21 21:54:27 host-mct-0412 netagent: INFO Authentication failure from unknown client
+2026-06-21 21:40:31 INFO [MCT-0412] Signal degradation detected, level -106dBm
+2026-06-21 21:20:10 ERROR [MCT-0356] Configuration reload completed
+Jun 21 21:11:45 host-mct-0231 netagent: WARN Link flapping detected on backhaul interface
+2026-06-21 21:31:02 INFO [MCT-0412] Link flapping detected on backhaul interface
+2026-06-21 22:20:23 INFO [MCT-0412] Authentication failure from unknown client
+2026-06-21 22:03:47 WARN [MCT-0078] Packet loss detected: 9%
+2026-06-21 22:25:54 INFO [MCT-0412] Authentication failure from unknown client
+2026-06-21 22:34:57 WARN [MCT-0078] Heartbeat received, status nominal
+2026-06-21 22:25:21 INFO [MCT-0187] Temperature threshold exceeded: 48C
+2026-06-21 22:02:34 INFO [MCT-0356] Handover completed successfully
+Jun 21 23:03:59 host-mct-0356 netagent: WARN Authentication failure from unknown client
+2026-06-21 23:27:17 INFO [MCT-0078] Configuration reload completed
+2026-06-21 23:55:45 INFO [MCT-0294] Authentication failure from unknown client
+2026-06-21 23:57:57 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-06-21 23:44:50 INFO [MCT-0412] Authentication failure from unknown client
+2026-06-21 23:50:57 INFO [MCT-0412] Heartbeat received, status nominal
+2026-06-22 00:09:57 INFO [MCT-0231] Configuration reload completed
+2026-06-22 00:26:16 INFO [MCT-0078] Signal degradation detected, level -87dBm
+2026-06-22 00:06:02 INFO [MCT-0412] High CPU utilization detected: 84%
+2026-06-22 00:22:13 ERROR [MCT-0187] Signal degradation detected, level -92dBm
+2026-06-22 01:52:55 INFO [MCT-0412] Handover completed successfully
+2026-06-22 01:27:33 ERROR [MCT-0412] Temperature threshold exceeded: 64C
+2026-06-22 01:38:10 INFO [MCT-0412] Authentication failure from unknown client
+2026-06-22 01:05:51 WARN [MCT-0231] Heartbeat received, status nominal
+2026-06-22 02:06:40 INFO [MCT-0412] Signal degradation detected, level -73dBm
+Jun 22 02:35:24 host-mct-0356 netagent: INFO Handover completed successfully
+2026-06-22 02:45:50 WARN [MCT-0078] Signal degradation detected, level -92dBm
+2026-06-22 02:16:19 WARN [MCT-0078] Authentication failure from unknown client
+2026-06-22 02:09:50 INFO [MCT-0231] Packet loss detected: 10%
+2026-06-22 02:27:15 INFO [MCT-0412] Authentication failure from unknown client
+2026-06-22 03:08:40 INFO [MCT-0356] Configuration reload completed
+2026-06-22 03:45:51 INFO [MCT-0231] Heartbeat received, status nominal
+2026-06-22 03:20:13 INFO [MCT-0187] Signal degradation detected, level -88dBm
+2026-06-22 03:34:58 ERROR [MCT-0078] Authentication failure from unknown client
+2026-06-22 03:11:15 INFO [MCT-0294] High CPU utilization detected: 52%
+2026-06-22 03:49:16 INFO [MCT-0356] Link flapping detected on backhaul interface
+Jun 22 04:07:29 host-mct-0231 netagent: ERROR Heartbeat received, status nominal
+2026-06-22 04:04:31 WARN [MCT-0231] High CPU utilization detected: 46%
+2026-06-22 04:40:04 INFO [MCT-0356] Authentication failure from unknown client
+MCT-0187 Signal degradation detected, level -108dBm ...truncated
+2026-06-22 04:34:00 INFO [MCT-0412] Link flapping detected on backhaul interface
+2026-06-22 04:32:48 INFO [MCT-0412] Temperature threshold exceeded: 48C
+2026-06-22 05:46:44 ERROR [MCT-0231] Link flapping detected on backhaul interface
+2026-06-22 05:41:18 INFO [MCT-0412] Handover completed successfully
+2026-06-22 05:43:54 WARN [MCT-0187] Link flapping detected on backhaul interface
+2026-06-22 06:31:27 WARN [MCT-0078] Authentication failure from unknown client
+2026-06-22 06:24:27 INFO [MCT-0412] Temperature threshold exceeded: 75C
+2026-06-22 06:32:16 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-06-22 07:51:20 INFO [MCT-0187] Configuration reload completed
+2026-06-22 07:09:49 INFO [MCT-0294] Signal degradation detected, level -95dBm
+2026-06-22 08:57:14 INFO [MCT-0294] Authentication failure from unknown client
+2026-06-22 08:45:38 ERROR [MCT-0294] Heartbeat received, status nominal
+2026-06-22 08:12:12 INFO [MCT-0294] Handover completed successfully
+2026-06-22 08:10:38 INFO [MCT-0356] Authentication failure from unknown client
+2026-06-22 08:00:58 INFO [MCT-0412] Configuration reload completed
+2026-06-22 08:04:30 INFO [MCT-0231] Authentication failure from unknown client
+2026-06-22 09:35:49 INFO [MCT-0231] Signal degradation detected, level -90dBm
+2026-06-22 09:53:23 ERROR [MCT-0231] Heartbeat received, status nominal
+2026-06-22 09:55:44 WARN [MCT-0294] High CPU utilization detected: 45%
+2026-06-22 09:00:59 INFO [MCT-0412] Signal degradation detected, level -99dBm
+2026-06-22 09:04:16 INFO [MCT-0294] Authentication failure from unknown client
+2026-06-22 10:20:55 INFO [MCT-0187] Authentication failure from unknown client
+2026-06-22 10:31:17 INFO [MCT-0078] Handover completed successfully
+2026-06-22 11:53:55 INFO [MCT-0412] High CPU utilization detected: 44%
+2026-06-22 11:42:13 INFO [MCT-0231] Authentication failure from unknown client
+2026-06-22 11:48:33 INFO [MCT-0412] Temperature threshold exceeded: 64C
+2026-06-22 11:58:08 INFO [MCT-0231] Temperature threshold exceeded: 74C
+2026-06-22 12:17:27 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-06-22 12:47:07 INFO [MCT-0231] Handover completed successfully
+2026-06-22 12:22:16 INFO [MCT-0356] Packet loss detected: 6%
+2026-06-22 13:32:21 INFO [MCT-0356] Link flapping detected on backhaul interface
+2026-06-22 13:12:18 INFO [MCT-0356] Configuration reload completed
+2026-06-22 13:43:03 INFO [MCT-0231] Heartbeat received, status nominal
+2026-06-22 13:04:34 INFO [MCT-0187] High CPU utilization detected: 84%
+2026-06-22 13:46:52 WARN [MCT-0187] Link flapping detected on backhaul interface
+2026-06-22 13:45:38 INFO [MCT-0294] Signal degradation detected, level -109dBm
+Jun 22 14:20:43 host-mct-0187 netagent: INFO Configuration reload completed
+2026-06-22 14:30:27 INFO [MCT-0078] Configuration reload completed
+2026-06-22 14:38:22 ERROR [MCT-0231] Signal degradation detected, level -84dBm
+2026-06-22 15:43:18 WARN [MCT-0412] Packet loss detected: 3%
+2026-06-22 15:21:28 INFO [MCT-0078] Temperature threshold exceeded: 66C
+2026-06-22 16:19:45 INFO [MCT-0294] Packet loss detected: 15%
+2026-06-22 16:33:46 INFO [MCT-0078] Configuration reload completed
+Jun 22 17:36:47 host-mct-0187 netagent: INFO Authentication failure from unknown client
+2026-06-22 17:40:06 ERROR [MCT-0356] Packet loss detected: 5%
+2026-06-22 18:25:37 INFO [MCT-0294] Link flapping detected on backhaul interface
+Jun 22 18:27:50 host-mct-0231 netagent: INFO Temperature threshold exceeded: 35C
+2026-06-22 18:29:43 INFO [MCT-0187] Link flapping detected on backhaul interface
+2026-06-22 18:51:18 INFO [MCT-0231] Signal degradation detected, level -102dBm
+Jun 22 19:27:22 host-mct-0231 netagent: INFO Signal degradation detected, level -112dBm
+2026-06-22 19:42:49 INFO [MCT-0412] Heartbeat received, status nominal
+2026-06-22 19:18:14 INFO [MCT-0231] Temperature threshold exceeded: 75C
+2026-06-22 19:57:16 ERROR [MCT-0231] Link flapping detected on backhaul interface
+2026-06-22 20:49:12 INFO [MCT-0078] Authentication failure from unknown client
+2026-06-22 20:59:40 INFO [MCT-0412] Configuration reload completed
+2026-06-22 20:44:20 INFO [MCT-0356] Temperature threshold exceeded: 62C
+2026-06-22 21:01:58 INFO [MCT-0356] Authentication failure from unknown client
+2026-06-22 21:32:23 INFO [MCT-0412] Packet loss detected: 1%
+2026-06-22 21:08:25 INFO [MCT-0356] Handover completed successfully
+2026-06-22 21:03:17 WARN [MCT-0231] Heartbeat received, status nominal
+2026-06-22 21:21:55 INFO [MCT-0078] Packet loss detected: 6%
+2026-06-22 22:31:08 INFO [MCT-0078] Configuration reload completed
+2026-06-22 22:44:12 INFO [MCT-0412] Signal degradation detected, level -106dBm
+2026-06-22 22:30:01 WARN [MCT-0231] Handover completed successfully
+Jun 22 22:52:15 host-mct-0187 netagent: WARN Packet loss detected: 14%
+2026-06-22 22:07:27 INFO [MCT-0412] Signal degradation detected, level -104dBm
+2026-06-22 22:34:12 INFO [MCT-0078] Link flapping detected on backhaul interface
+2026-06-22 23:24:44 WARN [MCT-0356] Handover completed successfully
+2026-06-22 23:07:36 INFO [MCT-0356] Link flapping detected on backhaul interface
+2026-06-22 23:08:29 WARN [MCT-0294] Handover completed successfully
+2026-06-22 23:13:22 ERROR [MCT-0412] Packet loss detected: 5%
+2026-06-23 00:46:36 INFO [MCT-0078] Configuration reload completed
+2026-06-23 00:30:24 ERROR [MCT-0078] Configuration reload completed
+2026-06-23 00:37:37 INFO [MCT-0294] Authentication failure from unknown client
+2026-06-23 00:06:31 ERROR [MCT-0078] Handover completed successfully
+2026-06-23 01:57:24 WARN [MCT-0078] Authentication failure from unknown client
+2026-06-23 01:04:28 WARN [MCT-0078] Signal degradation detected, level -104dBm
+2026-06-23 01:36:35 INFO [MCT-0078] Link flapping detected on backhaul interface
+2026-06-23 02:52:33 WARN [MCT-0356] High CPU utilization detected: 77%
+2026-06-23 02:57:00 INFO [MCT-0187] Authentication failure from unknown client
+2026-06-23 02:58:46 INFO [MCT-0078] Handover completed successfully
+Jun 23 03:57:35 host-mct-0412 netagent: WARN Heartbeat received, status nominal
+2026-06-23 03:05:08 WARN [MCT-0412] Link flapping detected on backhaul interface
+2026-06-23 03:21:01 INFO [MCT-0412] Link flapping detected on backhaul interface
+2026-06-23 03:18:04 INFO [MCT-0187] High CPU utilization detected: 73%
+2026-06-23 04:44:57 INFO [MCT-0412] Handover completed successfully
+Jun 23 04:12:21 host-mct-0294 netagent: WARN Signal degradation detected, level -107dBm
+Jun 23 05:31:04 host-mct-0187 netagent: WARN Signal degradation detected, level -93dBm
+2026-06-23 05:08:17 WARN [MCT-0356] Heartbeat received, status nominal
+2026-06-23 06:19:50 WARN [MCT-0356] High CPU utilization detected: 43%
+2026-06-23 06:43:43 WARN [MCT-0356] Packet loss detected: 12%
+2026-06-23 06:44:27 INFO [MCT-0356] Heartbeat received, status nominal
+2026-06-23 06:27:58 INFO [MCT-0294] High CPU utilization detected: 77%
+2026-06-23 06:36:02 ERROR [MCT-0412] Signal degradation detected, level -60dBm
+2026-06-23 07:11:18 INFO [MCT-0356] Temperature threshold exceeded: 50C
+2026-06-23 07:30:42 INFO [MCT-0356] Heartbeat received, status nominal
+2026-06-23 07:52:22 WARN [MCT-0078] High CPU utilization detected: 85%
+2026-06-23 08:15:33 WARN [MCT-0078] Temperature threshold exceeded: 67C
+2026-06-23 08:45:39 INFO [MCT-0356] Heartbeat received, status nominal
+Jun 23 08:13:07 host-mct-0412 netagent: INFO Configuration reload completed
+2026-06-23 08:31:53 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-06-23 09:31:01 WARN [MCT-0356] Authentication failure from unknown client
+Jun 23 09:27:34 host-mct-0078 netagent: INFO Link flapping detected on backhaul interface
+Jun 23 09:59:53 host-mct-0294 netagent: ERROR High CPU utilization detected: 41%
+2026-06-23 09:59:47 WARN [MCT-0078] Heartbeat received, status nominal
+Jun 23 09:36:49 host-mct-0078 netagent: INFO Configuration reload completed
+2026-06-23 09:51:43 ERROR [MCT-0294] Heartbeat received, status nominal
+2026-06-23 10:39:17 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-06-23 10:42:20 WARN [MCT-0412] Configuration reload completed
+2026-06-23 10:22:30 INFO [MCT-0231] Packet loss detected: 2%
+Jun 23 10:35:20 host-mct-0412 netagent: ERROR Handover completed successfully
+2026-06-23 10:14:40 INFO [MCT-0187] Signal degradation detected, level -101dBm
+2026-06-23 11:20:02 INFO [MCT-0412] High CPU utilization detected: 85%
+2026-06-23 11:34:45 INFO [MCT-0294] High CPU utilization detected: 46%
+2026-06-23 11:15:13 INFO [MCT-0231] Temperature threshold exceeded: 61C
+Jun 23 11:09:01 host-mct-0294 netagent: INFO Temperature threshold exceeded: 58C
+2026-06-23 11:39:01 INFO [MCT-0294] Signal degradation detected, level -97dBm
+2026-06-23 12:32:45 WARN [MCT-0294] Packet loss detected: 6%
+Jun 23 12:02:42 host-mct-0412 netagent: WARN Authentication failure from unknown client
+2026-06-23 12:36:32 ERROR [MCT-0187] Packet loss detected: 3%
+2026-06-23 13:38:30 INFO [MCT-0231] Packet loss detected: 6%
+2026-06-23 13:58:15 INFO [MCT-0294] Temperature threshold exceeded: 55C
+Jun 23 13:46:56 host-mct-0356 netagent: INFO Heartbeat received, status nominal
+2026-06-23 13:30:38 INFO [MCT-0078] Authentication failure from unknown client
+2026-06-23 13:43:37 INFO [MCT-0356] Link flapping detected on backhaul interface
+Jun 23 13:26:32 host-mct-0356 netagent: ERROR Handover completed successfully
+Jun 23 14:07:26 host-mct-0187 netagent: INFO Packet loss detected: 4%
+Jun 23 14:01:44 host-mct-0356 netagent: INFO Heartbeat received, status nominal
+MCT-0187 Link flapping detected on backhaul interface ...truncated
+2026-06-23 15:04:47 ERROR [MCT-0231] Handover completed successfully
+2026-06-23 15:44:08 WARN [MCT-0356] Packet loss detected: 11%
+2026-06-23 15:24:20 INFO [MCT-0356] Packet loss detected: 3%
+2026-06-23 16:03:36 INFO [MCT-0294] Packet loss detected: 9%
+2026-06-23 16:48:11 ERROR [MCT-0294] Signal degradation detected, level -63dBm
+2026-06-23 16:56:39 INFO [MCT-0412] Temperature threshold exceeded: 42C
+2026-06-23 16:14:56 INFO [MCT-0356] Link flapping detected on backhaul interface
+Jun 23 16:06:13 host-mct-0187 netagent: INFO Packet loss detected: 1%
+2026-06-23 17:51:12 INFO [MCT-0412] Signal degradation detected, level -92dBm
+Jun 23 17:08:53 host-mct-0412 netagent: INFO Heartbeat received, status nominal
+2026-06-23 17:16:05 WARN [MCT-0356] Link flapping detected on backhaul interface
+2026-06-23 17:50:14 WARN [MCT-0078] Temperature threshold exceeded: 56C
+2026-06-23 17:32:43 WARN [MCT-0078] Temperature threshold exceeded: 41C
+2026-06-23 17:42:53 WARN [MCT-0412] Signal degradation detected, level -75dBm
+2026-06-23 18:43:12 INFO [MCT-0187] Configuration reload completed
+2026-06-23 18:40:56 INFO [MCT-0187] Packet loss detected: 0%
+2026-06-23 18:35:39 INFO [MCT-0356] Configuration reload completed
+2026-06-23 18:40:22 INFO [MCT-0187] Configuration reload completed
+2026-06-23 18:50:40 INFO [MCT-0356] Temperature threshold exceeded: 53C
+2026-06-23 19:28:20 INFO [MCT-0356] Authentication failure from unknown client
+2026-06-23 19:44:25 WARN [MCT-0294] Handover completed successfully
+2026-06-23 19:18:17 INFO [MCT-0231] Authentication failure from unknown client
+2026-06-23 19:25:51 INFO [MCT-0356] Authentication failure from unknown client
+2026-06-23 20:40:52 INFO [MCT-0294] Handover completed successfully
+2026-06-23 20:07:39 INFO [MCT-0078] Configuration reload completed
+2026-06-23 20:49:45 INFO [MCT-0231] Temperature threshold exceeded: 70C
+2026-06-23 21:23:34 INFO [MCT-0187] Configuration reload completed
+2026-06-23 21:58:23 INFO [MCT-0187] High CPU utilization detected: 86%
+2026-06-23 21:48:33 INFO [MCT-0231] Authentication failure from unknown client
+2026-06-23 21:14:40 WARN [MCT-0231] High CPU utilization detected: 57%
+2026-06-23 21:52:47 WARN [MCT-0187] Heartbeat received, status nominal
+2026-06-23 21:53:34 INFO [MCT-0078] Configuration reload completed
+2026-06-23 22:50:20 INFO [MCT-0294] Signal degradation detected, level -96dBm
+2026-06-23 22:36:30 INFO [MCT-0078] Authentication failure from unknown client
+2026-06-23 22:34:32 INFO [MCT-0078] Signal degradation detected, level -84dBm
+2026-06-23 22:06:28 INFO [MCT-0078] Signal degradation detected, level -90dBm
+2026-06-23 22:06:41 INFO [MCT-0412] Configuration reload completed
+2026-06-23 22:55:31 INFO [MCT-0187] Heartbeat received, status nominal
+2026-06-23 23:03:49 INFO [MCT-0187] Authentication failure from unknown client
+2026-06-23 23:36:38 INFO [MCT-0078] Signal degradation detected, level -98dBm
+2026-06-23 23:41:15 INFO [MCT-0294] Handover completed successfully
+2026-06-23 23:24:08 WARN [MCT-0231] Configuration reload completed
+2026-06-23 23:02:56 INFO [MCT-0231] Configuration reload completed
+2026-06-23 23:26:25 INFO [MCT-0412] Heartbeat received, status nominal
+2026-06-24 00:41:10 INFO [MCT-0412] Packet loss detected: 11%
+2026-06-24 00:30:29 INFO [MCT-0294] Temperature threshold exceeded: 43C
+2026-06-24 00:00:20 INFO [MCT-0356] Configuration reload completed
+2026-06-24 00:44:06 INFO [MCT-0187] Temperature threshold exceeded: 74C
+2026-06-24 01:40:35 WARN [MCT-0294] Temperature threshold exceeded: 47C
+2026-06-24 01:37:46 INFO [MCT-0356] Authentication failure from unknown client
+2026-06-24 02:46:13 INFO [MCT-0231] Link flapping detected on backhaul interface
+MCT-0412 Handover completed successfully ...truncated
+2026-06-24 02:59:51 INFO [MCT-0231] Configuration reload completed
+2026-06-24 03:32:51 INFO [MCT-0187] Handover completed successfully
+2026-06-24 03:24:49 INFO [MCT-0356] Handover completed successfully
+2026-06-24 04:10:40 WARN [MCT-0187] Configuration reload completed
+Jun 24 04:43:07 host-mct-0294 netagent: INFO Authentication failure from unknown client
+2026-06-24 04:49:42 INFO [MCT-0356] Authentication failure from unknown client
+2026-06-24 04:59:47 ERROR [MCT-0187] High CPU utilization detected: 63%
+2026-06-24 04:21:06 ERROR [MCT-0294] Link flapping detected on backhaul interface
+Jun 24 04:41:30 host-mct-0294 netagent: INFO Link flapping detected on backhaul interface
+2026-06-24 05:40:29 INFO [MCT-0412] Handover completed successfully
+2026-06-24 05:39:57 WARN [MCT-0231] Configuration reload completed
+MCT-0231 Signal degradation detected, level -95dBm ...truncated
+Jun 24 05:41:39 host-mct-0187 netagent: WARN Temperature threshold exceeded: 55C
+2026-06-24 05:46:23 INFO [MCT-0412] Authentication failure from unknown client
+2026-06-24 06:46:17 INFO [MCT-0187] Handover completed successfully
+2026-06-24 06:11:40 WARN [MCT-0356] Signal degradation detected, level -96dBm
+2026-06-24 06:36:53 INFO [MCT-0356] Handover completed successfully
+2026-06-24 06:20:37 INFO [MCT-0187] Signal degradation detected, level -66dBm
+2026-06-24 06:05:56 WARN [MCT-0356] High CPU utilization detected: 93%
+2026-06-24 06:45:18 INFO [MCT-0356] Configuration reload completed
+2026-06-24 07:11:18 INFO [MCT-0187] Handover completed successfully
+2026-06-24 07:49:41 INFO [MCT-0294] Configuration reload completed
+2026-06-24 07:13:44 INFO [MCT-0412] Link flapping detected on backhaul interface
+2026-06-24 07:16:13 INFO [MCT-0187] Signal degradation detected, level -108dBm
+Jun 24 08:20:23 host-mct-0412 netagent: INFO Signal degradation detected, level -95dBm
+Jun 24 08:10:26 host-mct-0231 netagent: INFO Temperature threshold exceeded: 41C
+2026-06-24 08:10:29 INFO [MCT-0294] Signal degradation detected, level -87dBm
+2026-06-24 08:27:46 INFO [MCT-0078] High CPU utilization detected: 86%
+2026-06-24 08:19:02 ERROR [MCT-0356] High CPU utilization detected: 97%
+Jun 24 09:25:37 host-mct-0412 netagent: INFO Packet loss detected: 6%
+2026-06-24 09:48:08 INFO [MCT-0412] Temperature threshold exceeded: 40C
+Jun 24 09:51:22 host-mct-0187 netagent: INFO Configuration reload completed
+2026-06-24 09:19:05 INFO [MCT-0294] High CPU utilization detected: 45%
+Jun 24 10:30:10 host-mct-0231 netagent: INFO Handover completed successfully
+2026-06-24 10:24:53 INFO [MCT-0078] High CPU utilization detected: 98%
+2026-06-24 10:25:49 INFO [MCT-0187] Link flapping detected on backhaul interface
+2026-06-24 10:31:42 WARN [MCT-0294] Signal degradation detected, level -101dBm
+2026-06-24 11:21:32 WARN [MCT-0294] Authentication failure from unknown client
+2026-06-24 11:13:19 INFO [MCT-0231] Temperature threshold exceeded: 46C
+2026-06-24 11:24:43 WARN [MCT-0294] Signal degradation detected, level -99dBm
+2026-06-24 11:53:06 INFO [MCT-0412] Heartbeat received, status nominal
+2026-06-24 12:20:08 INFO [MCT-0187] Authentication failure from unknown client
+2026-06-24 12:25:27 WARN [MCT-0078] Link flapping detected on backhaul interface
+2026-06-24 13:23:49 INFO [MCT-0412] Temperature threshold exceeded: 58C
+2026-06-24 13:34:48 INFO [MCT-0356] Heartbeat received, status nominal
+Jun 24 13:46:55 host-mct-0412 netagent: INFO Signal degradation detected, level -86dBm
+2026-06-24 13:23:03 WARN [MCT-0356] Temperature threshold exceeded: 56C
+2026-06-24 13:34:17 INFO [MCT-0231] Temperature threshold exceeded: 63C
+2026-06-24 14:07:22 WARN [MCT-0412] Packet loss detected: 5%
+MCT-0231 Handover completed successfully ...truncated
+2026-06-24 15:58:52 ERROR [MCT-0187] Packet loss detected: 2%
+Jun 24 15:09:38 host-mct-0231 netagent: ERROR Heartbeat received, status nominal
+Jun 24 15:19:27 host-mct-0078 netagent: INFO Configuration reload completed
+2026-06-24 15:36:16 ERROR [MCT-0187] Packet loss detected: 1%
+2026-06-24 15:13:48 ERROR [MCT-0356] Link flapping detected on backhaul interface
+2026-06-24 15:38:25 ERROR [MCT-0231] Link flapping detected on backhaul interface
+2026-06-24 16:08:17 INFO [MCT-0078] Temperature threshold exceeded: 49C
+2026-06-24 16:04:39 INFO [MCT-0187] Handover completed successfully
+2026-06-24 16:59:35 INFO [MCT-0356] Temperature threshold exceeded: 63C
+2026-06-24 16:31:13 INFO [MCT-0078] Configuration reload completed
+2026-06-24 16:05:40 INFO [MCT-0412] Temperature threshold exceeded: 68C
+2026-06-24 17:43:29 INFO [MCT-0356] Configuration reload completed
+2026-06-24 17:48:18 INFO [MCT-0231] Handover completed successfully
+2026-06-24 17:06:25 INFO [MCT-0231] Heartbeat received, status nominal
+2026-06-24 17:25:35 INFO [MCT-0078] High CPU utilization detected: 97%
+2026-06-24 18:06:42 WARN [MCT-0078] Temperature threshold exceeded: 69C
+2026-06-24 18:31:48 INFO [MCT-0356] Handover completed successfully
+2026-06-24 18:53:21 WARN [MCT-0412] Configuration reload completed
+2026-06-24 18:26:26 INFO [MCT-0356] Signal degradation detected, level -76dBm
+2026-06-24 19:20:39 INFO [MCT-0231] Handover completed successfully
+2026-06-24 19:24:35 INFO [MCT-0078] High CPU utilization detected: 98%
+Jun 24 19:11:30 host-mct-0187 netagent: ERROR High CPU utilization detected: 48%
+2026-06-24 19:36:29 INFO [MCT-0187] Handover completed successfully
+2026-06-24 19:51:38 WARN [MCT-0231] Configuration reload completed
+2026-06-24 20:30:55 INFO [MCT-0412] Authentication failure from unknown client
+2026-06-24 20:41:34 WARN [MCT-0412] Handover completed successfully
+2026-06-24 20:49:02 INFO [MCT-0078] Packet loss detected: 13%
+2026-06-24 20:09:54 INFO [MCT-0231] Heartbeat received, status nominal
+2026-06-24 20:58:15 WARN [MCT-0187] High CPU utilization detected: 46%
+2026-06-24 21:48:16 INFO [MCT-0187] Handover completed successfully
+2026-06-24 21:02:48 INFO [MCT-0412] Packet loss detected: 11%
+2026-06-24 21:18:19 ERROR [MCT-0078] Configuration reload completed
+2026-06-24 21:18:09 WARN [MCT-0078] Configuration reload completed
+2026-06-24 21:01:54 INFO [MCT-0187] Link flapping detected on backhaul interface
+2026-06-24 22:55:33 INFO [MCT-0078] Configuration reload completed
+2026-06-24 22:55:59 INFO [MCT-0356] Configuration reload completed
+2026-06-24 22:00:42 ERROR [MCT-0356] Temperature threshold exceeded: 48C
+2026-06-24 22:49:46 WARN [MCT-0412] High CPU utilization detected: 71%
+Jun 24 22:57:14 host-mct-0412 netagent: WARN Temperature threshold exceeded: 60C
+MCT-0412 Packet loss detected: 2% ...truncated
+2026-06-24 23:36:33 INFO [MCT-0356] Link flapping detected on backhaul interface
+2026-06-24 23:29:11 INFO [MCT-0078] Link flapping detected on backhaul interface
+2026-06-25 00:33:19 INFO [MCT-0187] High CPU utilization detected: 77%
+2026-06-25 00:56:50 INFO [MCT-0412] Heartbeat received, status nominal
+Jun 25 01:34:37 host-mct-0231 netagent: INFO Handover completed successfully
+MCT-0231 High CPU utilization detected: 91% ...truncated
+2026-06-25 01:48:26 INFO [MCT-0294] Handover completed successfully
+2026-06-25 02:55:34 INFO [MCT-0294] Link flapping detected on backhaul interface
+2026-06-25 02:48:11 INFO [MCT-0231] Temperature threshold exceeded: 66C
+2026-06-25 02:43:19 INFO [MCT-0356] Handover completed successfully
+2026-06-25 02:48:14 INFO [MCT-0231] Packet loss detected: 15%
+Jun 25 03:13:36 host-mct-0412 netagent: INFO Temperature threshold exceeded: 60C
+2026-06-25 03:42:10 INFO [MCT-0412] Packet loss detected: 13%
+2026-06-25 03:14:59 INFO [MCT-0294] Link flapping detected on backhaul interface
+2026-06-25 03:20:28 INFO [MCT-0078] Authentication failure from unknown client
+2026-06-25 04:41:51 INFO [MCT-0294] Handover completed successfully
+2026-06-25 04:16:18 WARN [MCT-0078] Signal degradation detected, level -95dBm
+2026-06-25 04:12:51 INFO [MCT-0078] Packet loss detected: 3%
+2026-06-25 04:20:46 INFO [MCT-0187] Handover completed successfully
+2026-06-25 04:37:24 INFO [MCT-0412] Signal degradation detected, level -75dBm
+Jun 25 05:30:08 host-mct-0231 netagent: WARN Heartbeat received, status nominal
+2026-06-25 05:19:36 INFO [MCT-0412] Heartbeat received, status nominal
+Jun 25 05:44:01 host-mct-0294 netagent: INFO Heartbeat received, status nominal
+2026-06-25 05:47:56 INFO [MCT-0356] Temperature threshold exceeded: 64C
+2026-06-25 06:38:47 ERROR [MCT-0294] Configuration reload completed
+MCT-0356 Signal degradation detected, level -83dBm ...truncated
+2026-06-25 06:55:51 INFO [MCT-0412] Packet loss detected: 10%
+2026-06-25 06:04:36 INFO [MCT-0078] Packet loss detected: 5%
+2026-06-25 07:59:29 INFO [MCT-0412] High CPU utilization detected: 44%
+2026-06-25 07:09:41 INFO [MCT-0078] Configuration reload completed
+2026-06-25 08:25:36 INFO [MCT-0231] Authentication failure from unknown client
+Jun 25 08:54:14 host-mct-0294 netagent: INFO Temperature threshold exceeded: 47C
+2026-06-25 08:55:36 INFO [MCT-0078] Configuration reload completed
+Jun 25 08:54:02 host-mct-0412 netagent: WARN Packet loss detected: 10%
+2026-06-25 08:13:12 INFO [MCT-0078] Authentication failure from unknown client
+2026-06-25 09:53:24 INFO [MCT-0231] High CPU utilization detected: 43%
+2026-06-25 09:49:24 INFO [MCT-0187] Heartbeat received, status nominal
+2026-06-25 09:07:31 WARN [MCT-0187] Temperature threshold exceeded: 61C
+2026-06-25 09:51:32 INFO [MCT-0231] Link flapping detected on backhaul interface
+Jun 25 09:25:54 host-mct-0356 netagent: INFO Temperature threshold exceeded: 39C
+2026-06-25 10:44:05 INFO [MCT-0187] Authentication failure from unknown client
+2026-06-25 10:11:36 INFO [MCT-0187] Packet loss detected: 1%
+2026-06-25 10:55:47 INFO [MCT-0187] Temperature threshold exceeded: 45C
+2026-06-25 10:09:47 WARN [MCT-0412] Configuration reload completed
+2026-06-25 11:25:40 INFO [MCT-0294] Link flapping detected on backhaul interface
+2026-06-25 11:02:47 WARN [MCT-0356] Authentication failure from unknown client
+MCT-0231 Authentication failure from unknown client ...truncated
+2026-06-25 12:08:54 INFO [MCT-0356] Signal degradation detected, level -96dBm
+2026-06-25 12:34:23 ERROR [MCT-0078] Heartbeat received, status nominal
+2026-06-25 12:08:51 ERROR [MCT-0412] High CPU utilization detected: 45%
+2026-06-25 12:06:15 INFO [MCT-0412] Configuration reload completed
+2026-06-25 12:42:37 INFO [MCT-0356] Link flapping detected on backhaul interface
+2026-06-25 12:09:37 WARN [MCT-0078] Signal degradation detected, level -68dBm
+2026-06-25 13:09:40 INFO [MCT-0231] High CPU utilization detected: 65%
+2026-06-25 13:54:22 INFO [MCT-0356] Authentication failure from unknown client
+2026-06-25 13:47:17 INFO [MCT-0231] Packet loss detected: 8%
+2026-06-25 14:29:42 INFO [MCT-0412] Temperature threshold exceeded: 51C
+2026-06-25 14:41:01 ERROR [MCT-0356] Configuration reload completed
+Jun 25 14:18:08 host-mct-0078 netagent: WARN Link flapping detected on backhaul interface
+2026-06-25 14:11:25 WARN [MCT-0412] Packet loss detected: 0%
+2026-06-25 14:22:33 INFO [MCT-0078] Configuration reload completed
+2026-06-25 15:14:44 ERROR [MCT-0412] Packet loss detected: 3%
+2026-06-25 15:40:54 INFO [MCT-0078] Configuration reload completed
+2026-06-25 15:18:24 ERROR [MCT-0356] Authentication failure from unknown client
+2026-06-25 15:00:04 INFO [MCT-0294] Packet loss detected: 2%
+2026-06-25 16:09:30 WARN [MCT-0187] High CPU utilization detected: 90%
+2026-06-25 16:15:53 INFO [MCT-0187] High CPU utilization detected: 48%
+2026-06-25 16:43:09 INFO [MCT-0412] Configuration reload completed
+2026-06-25 16:19:33 INFO [MCT-0412] Handover completed successfully
+Jun 25 16:47:39 host-mct-0412 netagent: INFO Heartbeat received, status nominal
+2026-06-25 17:53:57 INFO [MCT-0356] Handover completed successfully
+2026-06-25 17:33:06 INFO [MCT-0187] Temperature threshold exceeded: 66C
+2026-06-25 18:53:46 WARN [MCT-0294] Link flapping detected on backhaul interface
+2026-06-25 18:22:05 INFO [MCT-0294] Handover completed successfully
+2026-06-25 19:49:52 WARN [MCT-0231] Packet loss detected: 12%
+2026-06-25 19:24:02 INFO [MCT-0078] Heartbeat received, status nominal
+2026-06-25 19:45:57 INFO [MCT-0078] Authentication failure from unknown client
+2026-06-25 19:54:29 INFO [MCT-0356] Packet loss detected: 13%
+2026-06-25 20:36:11 INFO [MCT-0187] Temperature threshold exceeded: 61C
+2026-06-25 20:22:52 INFO [MCT-0294] Temperature threshold exceeded: 63C
+2026-06-25 21:13:35 WARN [MCT-0187] Packet loss detected: 11%
+2026-06-25 21:54:31 WARN [MCT-0187] Temperature threshold exceeded: 69C
+2026-06-25 21:06:58 WARN [MCT-0294] Authentication failure from unknown client
+2026-06-25 21:16:54 WARN [MCT-0187] Temperature threshold exceeded: 63C
+2026-06-25 22:01:07 INFO [MCT-0294] Link flapping detected on backhaul interface
+Jun 25 22:11:25 host-mct-0412 netagent: INFO Heartbeat received, status nominal
+2026-06-25 22:45:21 INFO [MCT-0187] Authentication failure from unknown client
+2026-06-25 23:36:05 INFO [MCT-0412] High CPU utilization detected: 92%
+2026-06-25 23:17:01 INFO [MCT-0078] High CPU utilization detected: 96%
+2026-06-25 23:09:00 INFO [MCT-0187] Signal degradation detected, level -61dBm
+2026-06-25 23:36:12 INFO [MCT-0412] Packet loss detected: 12%
+Jun 26 00:27:23 host-mct-0294 netagent: INFO High CPU utilization detected: 74%
+2026-06-26 00:20:55 WARN [MCT-0187] High CPU utilization detected: 74%
+2026-06-26 00:45:30 INFO [MCT-0412] Heartbeat received, status nominal
+2026-06-26 00:44:41 ERROR [MCT-0078] High CPU utilization detected: 57%
+Jun 26 01:37:27 host-mct-0356 netagent: INFO Configuration reload completed
+Jun 26 01:55:45 host-mct-0356 netagent: INFO Temperature threshold exceeded: 52C
+2026-06-26 01:01:45 INFO [MCT-0078] Authentication failure from unknown client
+2026-06-26 01:19:34 INFO [MCT-0356] Link flapping detected on backhaul interface
+2026-06-26 01:43:37 INFO [MCT-0412] Signal degradation detected, level -76dBm
+2026-06-26 02:04:33 INFO [MCT-0412] Configuration reload completed
+2026-06-26 02:41:59 INFO [MCT-0231] Heartbeat received, status nominal
+2026-06-26 03:24:44 INFO [MCT-0356] Temperature threshold exceeded: 54C
+2026-06-26 03:56:16 INFO [MCT-0356] Configuration reload completed
+MCT-0078 Heartbeat received, status nominal ...truncated
+2026-06-26 03:43:23 INFO [MCT-0231] Signal degradation detected, level -82dBm
+2026-06-26 03:51:57 INFO [MCT-0231] Temperature threshold exceeded: 46C
+2026-06-26 04:34:13 ERROR [MCT-0187] Heartbeat received, status nominal
+2026-06-26 04:45:54 WARN [MCT-0356] Configuration reload completed
+2026-06-26 04:56:50 ERROR [MCT-0412] Link flapping detected on backhaul interface
+Jun 26 04:57:06 host-mct-0187 netagent: INFO Configuration reload completed
+2026-06-26 04:53:24 WARN [MCT-0412] Heartbeat received, status nominal
+2026-06-26 05:52:31 INFO [MCT-0187] Authentication failure from unknown client
+Jun 26 05:45:48 host-mct-0078 netagent: WARN Heartbeat received, status nominal
+2026-06-26 05:36:44 INFO [MCT-0412] Authentication failure from unknown client
+2026-06-26 06:18:40 INFO [MCT-0187] Authentication failure from unknown client
+2026-06-26 06:35:30 INFO [MCT-0294] Link flapping detected on backhaul interface
+2026-06-26 06:12:05 INFO [MCT-0231] Packet loss detected: 1%
+2026-06-26 06:19:24 INFO [MCT-0231] Packet loss detected: 5%
+2026-06-26 06:44:02 ERROR [MCT-0078] Heartbeat received, status nominal
+Jun 26 07:13:36 host-mct-0356 netagent: INFO Signal degradation detected, level -113dBm
+Jun 26 07:57:15 host-mct-0231 netagent: INFO Temperature threshold exceeded: 49C
+2026-06-26 07:02:09 INFO [MCT-0356] High CPU utilization detected: 82%
+2026-06-26 08:56:41 WARN [MCT-0187] Link flapping detected on backhaul interface
+2026-06-26 08:17:53 ERROR [MCT-0356] Handover completed successfully
+Jun 26 08:08:42 host-mct-0356 netagent: INFO Heartbeat received, status nominal
+2026-06-26 08:04:11 INFO [MCT-0356] Configuration reload completed
+2026-06-26 09:16:06 WARN [MCT-0412] Authentication failure from unknown client
+2026-06-26 09:12:08 INFO [MCT-0356] Signal degradation detected, level -85dBm
+2026-06-26 09:11:05 WARN [MCT-0356] Heartbeat received, status nominal
+2026-06-26 09:28:38 WARN [MCT-0187] Packet loss detected: 10%
+2026-06-26 10:21:55 ERROR [MCT-0187] Configuration reload completed
+2026-06-26 10:18:32 INFO [MCT-0187] Configuration reload completed
+2026-06-26 11:53:15 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-06-26 11:04:26 INFO [MCT-0078] Signal degradation detected, level -76dBm
+2026-06-26 11:57:06 INFO [MCT-0187] Signal degradation detected, level -91dBm
+2026-06-26 11:07:54 INFO [MCT-0412] Signal degradation detected, level -79dBm
+Jun 26 11:59:36 host-mct-0356 netagent: INFO Link flapping detected on backhaul interface
+2026-06-26 12:31:39 INFO [MCT-0078] Handover completed successfully
+2026-06-26 12:14:09 INFO [MCT-0294] Configuration reload completed
+MCT-0356 Handover completed successfully ...truncated
+Jun 26 13:22:13 host-mct-0078 netagent: ERROR Authentication failure from unknown client
+2026-06-26 13:23:21 INFO [MCT-0356] Authentication failure from unknown client
+2026-06-26 13:12:36 INFO [MCT-0078] Temperature threshold exceeded: 61C
+2026-06-26 14:09:30 INFO [MCT-0356] Handover completed successfully
+2026-06-26 14:21:35 WARN [MCT-0187] Authentication failure from unknown client
+2026-06-26 14:24:36 INFO [MCT-0187] Link flapping detected on backhaul interface
+2026-06-26 15:09:26 INFO [MCT-0187] High CPU utilization detected: 87%
+2026-06-26 15:33:47 INFO [MCT-0412] Signal degradation detected, level -72dBm
+2026-06-26 15:21:54 INFO [MCT-0231] Temperature threshold exceeded: 44C
+2026-06-26 15:23:39 ERROR [MCT-0231] Handover completed successfully
+2026-06-26 15:10:57 WARN [MCT-0412] Configuration reload completed
+2026-06-26 15:40:30 INFO [MCT-0412] Link flapping detected on backhaul interface
+2026-06-26 16:06:48 INFO [MCT-0356] Authentication failure from unknown client
+Jun 26 16:44:52 host-mct-0412 netagent: INFO Handover completed successfully
+2026-06-26 16:42:36 INFO [MCT-0356] Temperature threshold exceeded: 58C
+2026-06-26 17:43:25 ERROR [MCT-0294] Heartbeat received, status nominal
+MCT-0231 Handover completed successfully ...truncated
+2026-06-26 17:54:16 INFO [MCT-0294] Link flapping detected on backhaul interface
+2026-06-26 17:03:41 INFO [MCT-0187] Link flapping detected on backhaul interface
+Jun 26 17:48:42 host-mct-0078 netagent: INFO Heartbeat received, status nominal
+2026-06-26 17:00:47 INFO [MCT-0412] Link flapping detected on backhaul interface
+2026-06-26 18:24:21 INFO [MCT-0078] Packet loss detected: 13%
+Jun 26 18:22:46 host-mct-0187 netagent: INFO High CPU utilization detected: 58%
+2026-06-26 18:05:51 INFO [MCT-0078] Temperature threshold exceeded: 42C
+Jun 26 18:15:04 host-mct-0231 netagent: INFO Heartbeat received, status nominal
+2026-06-26 19:00:47 WARN [MCT-0078] Heartbeat received, status nominal
+Jun 26 19:50:42 host-mct-0294 netagent: INFO Heartbeat received, status nominal
+2026-06-26 20:05:45 ERROR [MCT-0187] Signal degradation detected, level -88dBm
+2026-06-26 20:24:20 INFO [MCT-0231] High CPU utilization detected: 92%
+2026-06-26 21:18:46 INFO [MCT-0356] Signal degradation detected, level -87dBm
+2026-06-26 21:16:09 WARN [MCT-0187] High CPU utilization detected: 47%
+2026-06-26 21:48:14 INFO [MCT-0294] Link flapping detected on backhaul interface
+2026-06-26 22:47:15 INFO [MCT-0294] Link flapping detected on backhaul interface
+MCT-0356 Authentication failure from unknown client ...truncated
+2026-06-26 22:05:20 INFO [MCT-0078] Temperature threshold exceeded: 73C
+2026-06-26 22:53:20 INFO [MCT-0078] Handover completed successfully
+Jun 26 23:37:10 host-mct-0187 netagent: INFO Temperature threshold exceeded: 64C
+Jun 26 23:29:55 host-mct-0356 netagent: WARN Handover completed successfully
+2026-06-26 23:50:20 INFO [MCT-0187] Configuration reload completed
+2026-06-27 00:37:11 INFO [MCT-0187] Signal degradation detected, level -90dBm
+2026-06-27 00:31:25 INFO [MCT-0231] Packet loss detected: 15%
+Jun 27 00:27:27 host-mct-0356 netagent: ERROR Configuration reload completed
+2026-06-27 01:45:30 INFO [MCT-0294] Configuration reload completed
+2026-06-27 01:19:40 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-06-27 02:21:46 INFO [MCT-0294] Configuration reload completed
+2026-06-27 02:26:15 INFO [MCT-0294] Temperature threshold exceeded: 55C
+2026-06-27 02:21:36 WARN [MCT-0412] High CPU utilization detected: 60%
+2026-06-27 02:15:52 WARN [MCT-0412] Handover completed successfully
+2026-06-27 02:24:48 INFO [MCT-0231] Temperature threshold exceeded: 66C
+2026-06-27 02:17:04 INFO [MCT-0078] High CPU utilization detected: 89%
+2026-06-27 03:15:14 INFO [MCT-0356] Temperature threshold exceeded: 74C
+2026-06-27 03:20:31 ERROR [MCT-0294] Packet loss detected: 3%
+2026-06-27 04:56:12 INFO [MCT-0078] Packet loss detected: 13%
+2026-06-27 04:19:16 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-06-27 05:40:24 INFO [MCT-0356] Handover completed successfully
+2026-06-27 05:45:38 INFO [MCT-0187] Configuration reload completed
+2026-06-27 05:35:30 INFO [MCT-0294] Temperature threshold exceeded: 59C
+Jun 27 06:11:20 host-mct-0356 netagent: INFO Signal degradation detected, level -74dBm
+2026-06-27 06:46:45 WARN [MCT-0231] Handover completed successfully
+2026-06-27 06:45:15 INFO [MCT-0187] Temperature threshold exceeded: 40C
+2026-06-27 06:31:25 INFO [MCT-0231] Packet loss detected: 4%
+2026-06-27 07:28:10 INFO [MCT-0187] Link flapping detected on backhaul interface
+2026-06-27 07:14:30 INFO [MCT-0078] High CPU utilization detected: 54%
+2026-06-27 08:48:40 INFO [MCT-0356] Signal degradation detected, level -83dBm
+2026-06-27 08:44:26 INFO [MCT-0078] Signal degradation detected, level -103dBm
+2026-06-27 08:00:22 WARN [MCT-0356] Temperature threshold exceeded: 45C
+2026-06-27 08:00:58 INFO [MCT-0412] Link flapping detected on backhaul interface
+2026-06-27 09:16:21 INFO [MCT-0412] Link flapping detected on backhaul interface
+2026-06-27 09:41:42 INFO [MCT-0412] Authentication failure from unknown client
+Jun 27 09:47:59 host-mct-0231 netagent: WARN High CPU utilization detected: 76%
+2026-06-27 10:29:03 INFO [MCT-0294] High CPU utilization detected: 96%
+2026-06-27 10:00:13 WARN [MCT-0294] Temperature threshold exceeded: 59C
+2026-06-27 10:38:48 INFO [MCT-0356] Handover completed successfully
+Jun 27 10:54:15 host-mct-0078 netagent: INFO Heartbeat received, status nominal
+2026-06-27 11:19:28 INFO [MCT-0231] Configuration reload completed
+2026-06-27 11:47:56 INFO [MCT-0356] Link flapping detected on backhaul interface
+Jun 27 11:19:09 host-mct-0231 netagent: INFO High CPU utilization detected: 98%
+2026-06-27 11:11:00 INFO [MCT-0356] High CPU utilization detected: 95%
+2026-06-27 12:04:46 INFO [MCT-0356] High CPU utilization detected: 65%
+Jun 27 12:53:29 host-mct-0356 netagent: INFO Signal degradation detected, level -79dBm
+Jun 27 12:45:18 host-mct-0294 netagent: WARN High CPU utilization detected: 57%
+2026-06-27 12:15:44 INFO [MCT-0187] Signal degradation detected, level -74dBm
+2026-06-27 12:31:50 INFO [MCT-0078] Signal degradation detected, level -97dBm
+2026-06-27 12:34:10 INFO [MCT-0356] Temperature threshold exceeded: 69C
+2026-06-27 13:11:37 INFO [MCT-0356] Handover completed successfully
+2026-06-27 13:43:34 INFO [MCT-0356] Authentication failure from unknown client
+2026-06-27 13:41:29 INFO [MCT-0294] Packet loss detected: 1%
+MCT-0078 Configuration reload completed ...truncated
+2026-06-27 14:25:05 WARN [MCT-0078] Heartbeat received, status nominal
+2026-06-27 14:59:35 INFO [MCT-0294] Configuration reload completed
+2026-06-27 14:53:51 INFO [MCT-0078] Authentication failure from unknown client
+Jun 27 15:48:06 host-mct-0078 netagent: INFO Handover completed successfully
+2026-06-27 15:51:06 INFO [MCT-0412] Heartbeat received, status nominal
+2026-06-27 15:34:40 INFO [MCT-0187] High CPU utilization detected: 41%
+Jun 27 15:52:49 host-mct-0187 netagent: INFO Heartbeat received, status nominal
+2026-06-27 15:25:00 INFO [MCT-0078] Link flapping detected on backhaul interface
+2026-06-27 16:58:30 INFO [MCT-0412] Signal degradation detected, level -72dBm
+2026-06-27 16:16:44 INFO [MCT-0231] Authentication failure from unknown client
+2026-06-27 16:56:22 ERROR [MCT-0412] Handover completed successfully
+2026-06-27 16:30:16 INFO [MCT-0231] Heartbeat received, status nominal
+2026-06-27 16:21:15 INFO [MCT-0078] Handover completed successfully
+2026-06-27 16:06:00 INFO [MCT-0356] Signal degradation detected, level -83dBm
+2026-06-27 17:51:59 INFO [MCT-0356] Signal degradation detected, level -99dBm
+2026-06-27 17:18:54 INFO [MCT-0356] Link flapping detected on backhaul interface
+2026-06-27 17:12:30 INFO [MCT-0231] Signal degradation detected, level -91dBm
+2026-06-27 17:14:21 WARN [MCT-0187] Handover completed successfully
+2026-06-27 17:08:47 ERROR [MCT-0187] Signal degradation detected, level -87dBm
+2026-06-27 17:57:44 INFO [MCT-0412] Packet loss detected: 1%
+2026-06-27 18:27:04 INFO [MCT-0078] Link flapping detected on backhaul interface
+2026-06-27 18:58:59 WARN [MCT-0187] Heartbeat received, status nominal
+2026-06-27 18:42:34 INFO [MCT-0356] Link flapping detected on backhaul interface
+2026-06-27 18:14:12 INFO [MCT-0231] Configuration reload completed
+Jun 27 18:50:00 host-mct-0412 netagent: INFO Link flapping detected on backhaul interface
+2026-06-27 18:20:58 INFO [MCT-0187] Handover completed successfully
+2026-06-27 19:11:24 INFO [MCT-0231] Packet loss detected: 4%
+2026-06-27 19:09:55 WARN [MCT-0412] Handover completed successfully
+2026-06-27 19:53:40 INFO [MCT-0356] High CPU utilization detected: 56%
+2026-06-27 20:49:25 INFO [MCT-0294] Temperature threshold exceeded: 73C
+2026-06-27 20:30:39 ERROR [MCT-0187] Packet loss detected: 5%
+2026-06-27 21:31:49 INFO [MCT-0294] Signal degradation detected, level -89dBm
+2026-06-27 21:49:41 INFO [MCT-0187] Link flapping detected on backhaul interface
+2026-06-27 21:38:20 ERROR [MCT-0412] Handover completed successfully
+2026-06-27 21:44:31 ERROR [MCT-0231] Packet loss detected: 2%
+2026-06-27 21:59:17 WARN [MCT-0294] Packet loss detected: 7%
+2026-06-27 21:19:12 WARN [MCT-0294] Packet loss detected: 8%
+2026-06-27 22:56:50 INFO [MCT-0412] Link flapping detected on backhaul interface
+2026-06-27 22:37:33 INFO [MCT-0356] Link flapping detected on backhaul interface
+2026-06-27 22:51:31 INFO [MCT-0078] Authentication failure from unknown client
+2026-06-27 23:38:04 INFO [MCT-0294] Authentication failure from unknown client
+2026-06-27 23:59:31 INFO [MCT-0294] Packet loss detected: 13%
+2026-06-27 23:27:40 ERROR [MCT-0231] Heartbeat received, status nominal
+2026-06-28 00:23:48 WARN [MCT-0231] Signal degradation detected, level -113dBm
+2026-06-28 00:17:08 WARN [MCT-0412] Authentication failure from unknown client
+Jun 28 00:39:46 host-mct-0294 netagent: INFO Authentication failure from unknown client
+2026-06-28 01:09:01 INFO [MCT-0187] Temperature threshold exceeded: 45C
+2026-06-28 01:01:10 INFO [MCT-0412] Link flapping detected on backhaul interface
+2026-06-28 01:14:15 INFO [MCT-0356] Configuration reload completed
+2026-06-28 01:42:19 INFO [MCT-0187] Authentication failure from unknown client
+2026-06-28 02:28:28 INFO [MCT-0078] Authentication failure from unknown client
+2026-06-28 02:13:56 INFO [MCT-0294] Authentication failure from unknown client
+2026-06-28 02:32:39 INFO [MCT-0356] Handover completed successfully
+2026-06-28 02:53:44 INFO [MCT-0412] Configuration reload completed
+2026-06-28 02:17:15 WARN [MCT-0356] High CPU utilization detected: 78%
+2026-06-28 03:41:44 INFO [MCT-0187] Signal degradation detected, level -91dBm
+2026-06-28 03:27:46 INFO [MCT-0356] Authentication failure from unknown client
+2026-06-28 03:58:16 INFO [MCT-0294] Configuration reload completed
+2026-06-28 03:23:03 WARN [MCT-0356] Heartbeat received, status nominal
+Jun 28 03:03:16 host-mct-0412 netagent: INFO Link flapping detected on backhaul interface
+2026-06-28 03:55:58 INFO [MCT-0294] Authentication failure from unknown client
+Jun 28 04:03:36 host-mct-0412 netagent: INFO Configuration reload completed
+2026-06-28 04:01:51 ERROR [MCT-0187] Heartbeat received, status nominal
+2026-06-28 05:07:49 INFO [MCT-0412] Temperature threshold exceeded: 44C
+2026-06-28 05:20:54 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-06-28 05:03:30 INFO [MCT-0187] Configuration reload completed
+2026-06-28 06:15:29 INFO [MCT-0356] Heartbeat received, status nominal
+Jun 28 06:08:00 host-mct-0356 netagent: INFO Packet loss detected: 12%
+2026-06-28 06:41:33 INFO [MCT-0356] Authentication failure from unknown client
+2026-06-28 06:08:51 INFO [MCT-0356] Heartbeat received, status nominal
+2026-06-28 07:24:19 INFO [MCT-0356] Temperature threshold exceeded: 36C
+2026-06-28 07:48:09 INFO [MCT-0078] Configuration reload completed
+2026-06-28 07:57:14 ERROR [MCT-0231] Link flapping detected on backhaul interface
+2026-06-28 07:29:08 INFO [MCT-0187] Signal degradation detected, level -100dBm
+2026-06-28 07:22:29 ERROR [MCT-0231] Authentication failure from unknown client
+2026-06-28 08:02:59 ERROR [MCT-0356] Handover completed successfully
+2026-06-28 08:10:00 ERROR [MCT-0412] Configuration reload completed
+2026-06-28 08:13:40 INFO [MCT-0412] Signal degradation detected, level -87dBm
+2026-06-28 08:18:23 INFO [MCT-0294] Packet loss detected: 15%
+2026-06-28 08:02:42 WARN [MCT-0412] Packet loss detected: 10%
+2026-06-28 08:46:46 INFO [MCT-0356] Configuration reload completed
+2026-06-28 09:14:02 INFO [MCT-0356] Signal degradation detected, level -107dBm
+2026-06-28 09:27:35 INFO [MCT-0187] High CPU utilization detected: 44%
+2026-06-28 09:50:04 INFO [MCT-0356] Configuration reload completed
+2026-06-28 09:39:46 ERROR [MCT-0294] Handover completed successfully
+2026-06-28 10:09:42 INFO [MCT-0412] Packet loss detected: 7%
+Jun 28 10:27:30 host-mct-0231 netagent: INFO Packet loss detected: 1%
+2026-06-28 10:51:55 INFO [MCT-0294] Configuration reload completed
+2026-06-28 10:59:06 INFO [MCT-0187] Packet loss detected: 13%
+2026-06-28 11:15:10 INFO [MCT-0231] Heartbeat received, status nominal
+2026-06-28 11:09:26 INFO [MCT-0356] Signal degradation detected, level -94dBm
+2026-06-28 11:59:25 INFO [MCT-0356] Authentication failure from unknown client
+2026-06-28 11:21:10 INFO [MCT-0187] Authentication failure from unknown client
+2026-06-28 12:34:27 INFO [MCT-0187] Heartbeat received, status nominal
+2026-06-28 12:02:08 INFO [MCT-0187] Temperature threshold exceeded: 57C
+2026-06-28 13:06:02 ERROR [MCT-0294] Heartbeat received, status nominal
+2026-06-28 13:52:31 INFO [MCT-0356] Link flapping detected on backhaul interface
+2026-06-28 13:08:04 INFO [MCT-0294] Link flapping detected on backhaul interface
+2026-06-28 13:44:18 INFO [MCT-0187] Temperature threshold exceeded: 65C
+2026-06-28 14:18:41 WARN [MCT-0294] Authentication failure from unknown client
+2026-06-28 14:15:29 INFO [MCT-0187] Configuration reload completed
+2026-06-28 14:08:09 WARN [MCT-0356] Link flapping detected on backhaul interface
+Jun 28 14:26:07 host-mct-0356 netagent: ERROR Packet loss detected: 6%
+2026-06-28 14:02:23 INFO [MCT-0078] High CPU utilization detected: 44%
+2026-06-28 14:24:11 WARN [MCT-0294] Handover completed successfully
+2026-06-28 15:45:27 INFO [MCT-0078] Configuration reload completed
+Jun 28 15:56:21 host-mct-0356 netagent: INFO Configuration reload completed
+2026-06-28 15:46:11 INFO [MCT-0187] Signal degradation detected, level -75dBm
+2026-06-28 15:30:49 WARN [MCT-0231] Packet loss detected: 10%
+Jun 28 16:33:25 host-mct-0294 netagent: WARN High CPU utilization detected: 89%
+2026-06-28 16:35:18 INFO [MCT-0412] Handover completed successfully
+Jun 28 16:50:04 host-mct-0078 netagent: INFO Authentication failure from unknown client
+2026-06-28 16:14:28 INFO [MCT-0412] Signal degradation detected, level -63dBm
+2026-06-28 16:33:14 INFO [MCT-0231] Handover completed successfully
+2026-06-28 16:51:51 INFO [MCT-0231] Packet loss detected: 9%
+Jun 28 17:37:13 host-mct-0356 netagent: INFO Packet loss detected: 7%
+2026-06-28 17:35:46 INFO [MCT-0356] Packet loss detected: 13%
+2026-06-28 18:01:06 INFO [MCT-0356] Link flapping detected on backhaul interface
+2026-06-28 18:13:46 INFO [MCT-0356] Heartbeat received, status nominal
+2026-06-28 18:55:07 WARN [MCT-0187] Signal degradation detected, level -100dBm
+2026-06-28 19:07:32 WARN [MCT-0294] Packet loss detected: 15%
+2026-06-28 19:50:05 INFO [MCT-0294] Heartbeat received, status nominal
+2026-06-28 19:46:01 ERROR [MCT-0294] Heartbeat received, status nominal
+2026-06-28 19:34:12 INFO [MCT-0078] Temperature threshold exceeded: 59C
+2026-06-28 19:49:51 INFO [MCT-0412] Configuration reload completed
+2026-06-28 20:14:53 INFO [MCT-0078] Handover completed successfully
+2026-06-28 20:12:57 INFO [MCT-0294] Handover completed successfully
+2026-06-28 21:21:26 WARN [MCT-0078] Signal degradation detected, level -95dBm
+2026-06-28 21:38:33 INFO [MCT-0231] Heartbeat received, status nominal
+2026-06-28 21:46:48 INFO [MCT-0412] Signal degradation detected, level -65dBm
+2026-06-28 21:52:27 INFO [MCT-0412] Heartbeat received, status nominal
+2026-06-28 22:21:54 INFO [MCT-0294] Heartbeat received, status nominal
+Jun 28 22:26:01 host-mct-0294 netagent: INFO Link flapping detected on backhaul interface
+Jun 28 22:38:54 host-mct-0412 netagent: INFO Heartbeat received, status nominal
+2026-06-28 23:13:37 WARN [MCT-0412] High CPU utilization detected: 57%
+2026-06-28 23:59:36 WARN [MCT-0412] Packet loss detected: 9%
+2026-06-28 23:48:59 INFO [MCT-0356] Authentication failure from unknown client
+2026-06-29 00:06:37 INFO [MCT-0231] Handover completed successfully
+2026-06-29 00:10:37 ERROR [MCT-0294] High CPU utilization detected: 61%
+2026-06-29 00:44:55 INFO [MCT-0412] Signal degradation detected, level -85dBm
+2026-06-29 01:26:00 INFO [MCT-0187] Link flapping detected on backhaul interface
+2026-06-29 01:27:13 INFO [MCT-0231] Authentication failure from unknown client
+2026-06-29 01:37:26 ERROR [MCT-0356] Link flapping detected on backhaul interface
+2026-06-29 01:41:38 INFO [MCT-0294] Heartbeat received, status nominal
+2026-06-29 01:11:52 INFO [MCT-0412] Heartbeat received, status nominal
+2026-06-29 01:47:02 WARN [MCT-0187] Authentication failure from unknown client
+2026-06-29 02:07:53 INFO [MCT-0078] Authentication failure from unknown client
+2026-06-29 02:41:50 INFO [MCT-0078] Temperature threshold exceeded: 59C
+2026-06-29 02:54:40 INFO [MCT-0187] Authentication failure from unknown client
+2026-06-29 03:03:16 INFO [MCT-0356] Handover completed successfully
+2026-06-29 03:26:07 WARN [MCT-0187] Configuration reload completed
+2026-06-29 03:50:48 INFO [MCT-0356] Handover completed successfully
+Jun 29 03:53:30 host-mct-0294 netagent: ERROR Link flapping detected on backhaul interface
+2026-06-29 04:41:31 INFO [MCT-0187] Packet loss detected: 3%
+2026-06-29 04:33:16 INFO [MCT-0294] Link flapping detected on backhaul interface
+2026-06-29 05:36:56 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-06-29 05:00:09 ERROR [MCT-0412] Temperature threshold exceeded: 70C
+2026-06-29 06:12:11 INFO [MCT-0356] Link flapping detected on backhaul interface
+Jun 29 06:37:12 host-mct-0294 netagent: INFO Temperature threshold exceeded: 65C
+2026-06-29 07:54:21 INFO [MCT-0231] High CPU utilization detected: 61%
+2026-06-29 07:01:44 INFO [MCT-0412] Configuration reload completed
+2026-06-29 07:47:04 INFO [MCT-0412] Packet loss detected: 7%
+2026-06-29 07:23:06 INFO [MCT-0187] Signal degradation detected, level -78dBm
+2026-06-29 08:05:21 ERROR [MCT-0187] Heartbeat received, status nominal
+Jun 29 08:17:34 host-mct-0078 netagent: INFO Signal degradation detected, level -62dBm
+2026-06-29 08:05:32 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-06-29 08:44:10 INFO [MCT-0412] Heartbeat received, status nominal
+2026-06-29 08:14:47 INFO [MCT-0187] Configuration reload completed
+2026-06-29 09:42:28 INFO [MCT-0231] Configuration reload completed
+2026-06-29 09:53:43 INFO [MCT-0294] Heartbeat received, status nominal
+2026-06-29 09:23:02 INFO [MCT-0187] Authentication failure from unknown client
+Jun 29 09:06:27 host-mct-0356 netagent: INFO Configuration reload completed
+2026-06-29 09:53:38 INFO [MCT-0187] High CPU utilization detected: 67%
+2026-06-29 10:13:59 WARN [MCT-0412] Signal degradation detected, level -103dBm
+2026-06-29 10:59:05 WARN [MCT-0356] Heartbeat received, status nominal
+2026-06-29 10:34:54 INFO [MCT-0078] Handover completed successfully
+2026-06-29 10:34:56 INFO [MCT-0187] Configuration reload completed
+2026-06-29 11:21:33 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-06-29 11:27:31 WARN [MCT-0231] High CPU utilization detected: 91%
+2026-06-29 11:28:04 INFO [MCT-0412] Packet loss detected: 14%
+2026-06-29 11:54:21 INFO [MCT-0294] Signal degradation detected, level -66dBm
+Jun 29 11:48:47 host-mct-0187 netagent: WARN Heartbeat received, status nominal
+2026-06-29 11:28:50 WARN [MCT-0231] Temperature threshold exceeded: 75C
+2026-06-29 12:24:43 INFO [MCT-0294] Packet loss detected: 8%
+2026-06-29 12:52:09 INFO [MCT-0412] Packet loss detected: 2%
+2026-06-29 12:32:39 WARN [MCT-0294] Temperature threshold exceeded: 37C
+2026-06-29 12:38:03 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-06-29 13:33:09 INFO [MCT-0294] Heartbeat received, status nominal
+2026-06-29 13:23:42 INFO [MCT-0294] Link flapping detected on backhaul interface
+2026-06-29 13:45:02 INFO [MCT-0412] Signal degradation detected, level -89dBm
+2026-06-29 13:35:29 INFO [MCT-0412] Signal degradation detected, level -66dBm
+Jun 29 13:17:51 host-mct-0231 netagent: INFO Heartbeat received, status nominal
+2026-06-29 13:47:00 INFO [MCT-0412] Link flapping detected on backhaul interface
+2026-06-29 14:12:24 WARN [MCT-0412] High CPU utilization detected: 81%
+2026-06-29 14:43:04 INFO [MCT-0187] Authentication failure from unknown client
+Jun 29 14:42:42 host-mct-0078 netagent: WARN Authentication failure from unknown client
+2026-06-29 15:46:46 WARN [MCT-0294] Authentication failure from unknown client
+Jun 29 15:52:24 host-mct-0231 netagent: INFO Authentication failure from unknown client
+2026-06-29 15:11:25 WARN [MCT-0231] Temperature threshold exceeded: 46C
+2026-06-29 16:05:30 INFO [MCT-0078] Authentication failure from unknown client
+2026-06-29 16:06:23 INFO [MCT-0078] Packet loss detected: 10%
+MCT-0356 Temperature threshold exceeded: 75C ...truncated
+2026-06-29 17:15:13 ERROR [MCT-0294] High CPU utilization detected: 92%
+2026-06-29 17:37:20 WARN [MCT-0294] Heartbeat received, status nominal
+2026-06-29 18:45:38 INFO [MCT-0231] Handover completed successfully
+2026-06-29 18:15:37 INFO [MCT-0187] High CPU utilization detected: 53%
+2026-06-29 19:56:26 WARN [MCT-0231] Heartbeat received, status nominal
+2026-06-29 19:24:06 INFO [MCT-0294] Packet loss detected: 0%
+2026-06-29 19:13:52 INFO [MCT-0187] Signal degradation detected, level -78dBm
+2026-06-29 20:33:59 INFO [MCT-0412] Authentication failure from unknown client
+2026-06-29 20:52:38 INFO [MCT-0294] Authentication failure from unknown client
+2026-06-29 20:50:22 INFO [MCT-0412] Signal degradation detected, level -111dBm
+2026-06-29 21:49:36 INFO [MCT-0078] Packet loss detected: 12%
+2026-06-29 21:53:01 INFO [MCT-0294] Authentication failure from unknown client
+2026-06-29 21:09:04 INFO [MCT-0412] Link flapping detected on backhaul interface
+Jun 29 21:44:47 host-mct-0231 netagent: WARN Link flapping detected on backhaul interface
+2026-06-29 21:53:23 INFO [MCT-0231] Temperature threshold exceeded: 60C
+Jun 29 21:02:33 host-mct-0078 netagent: INFO Heartbeat received, status nominal
+2026-06-29 22:33:56 INFO [MCT-0231] Authentication failure from unknown client
+Jun 29 22:24:09 host-mct-0231 netagent: INFO Heartbeat received, status nominal
+2026-06-29 22:16:57 INFO [MCT-0187] Signal degradation detected, level -63dBm
+MCT-0356 Packet loss detected: 6% ...truncated
+2026-06-29 23:18:47 ERROR [MCT-0294] Heartbeat received, status nominal
+2026-06-30 00:21:19 INFO [MCT-0187] Packet loss detected: 4%
+2026-06-30 00:14:41 INFO [MCT-0187] Heartbeat received, status nominal
+2026-06-30 00:38:52 INFO [MCT-0231] Temperature threshold exceeded: 39C
+2026-06-30 00:59:01 WARN [MCT-0187] Handover completed successfully
+Jun 30 00:36:39 host-mct-0078 netagent: ERROR Authentication failure from unknown client
+2026-06-30 01:41:38 WARN [MCT-0412] Handover completed successfully
+2026-06-30 01:37:24 INFO [MCT-0294] High CPU utilization detected: 61%
+2026-06-30 01:56:19 INFO [MCT-0412] High CPU utilization detected: 96%
+2026-06-30 01:18:49 INFO [MCT-0187] Authentication failure from unknown client
+2026-06-30 02:30:09 INFO [MCT-0412] Heartbeat received, status nominal
+2026-06-30 02:47:13 INFO [MCT-0187] High CPU utilization detected: 78%
+2026-06-30 03:41:15 WARN [MCT-0294] Packet loss detected: 0%
+2026-06-30 03:52:00 WARN [MCT-0294] Authentication failure from unknown client
+2026-06-30 03:51:54 WARN [MCT-0412] Authentication failure from unknown client
+Jun 30 03:05:50 host-mct-0294 netagent: INFO Authentication failure from unknown client
+2026-06-30 03:00:35 INFO [MCT-0187] Authentication failure from unknown client
+2026-06-30 03:36:21 ERROR [MCT-0294] Heartbeat received, status nominal
+2026-06-30 04:37:50 WARN [MCT-0187] Packet loss detected: 0%
+2026-06-30 04:30:48 INFO [MCT-0187] Signal degradation detected, level -73dBm
+2026-06-30 04:04:03 INFO [MCT-0356] Authentication failure from unknown client
+2026-06-30 05:52:52 WARN [MCT-0294] Signal degradation detected, level -111dBm
+2026-06-30 05:05:18 INFO [MCT-0294] Heartbeat received, status nominal
+2026-06-30 05:55:40 INFO [MCT-0187] Handover completed successfully
+2026-06-30 05:14:40 INFO [MCT-0294] Signal degradation detected, level -84dBm
+2026-06-30 05:45:28 WARN [MCT-0231] Authentication failure from unknown client
+Jun 30 05:01:35 host-mct-0294 netagent: WARN Handover completed successfully
+2026-06-30 06:44:59 INFO [MCT-0412] Link flapping detected on backhaul interface
+2026-06-30 06:12:12 INFO [MCT-0187] Heartbeat received, status nominal
+2026-06-30 06:06:29 INFO [MCT-0356] Heartbeat received, status nominal
+2026-06-30 07:10:00 INFO [MCT-0412] High CPU utilization detected: 67%
+2026-06-30 07:34:36 ERROR [MCT-0356] Authentication failure from unknown client
+2026-06-30 08:19:16 INFO [MCT-0294] Configuration reload completed
+2026-06-30 08:18:32 INFO [MCT-0356] Heartbeat received, status nominal
+Jun 30 08:43:16 host-mct-0187 netagent: WARN Authentication failure from unknown client
+2026-06-30 08:50:31 INFO [MCT-0078] Configuration reload completed
+2026-06-30 08:57:52 INFO [MCT-0356] Configuration reload completed
+2026-06-30 08:10:36 INFO [MCT-0356] Handover completed successfully
+2026-06-30 09:55:52 INFO [MCT-0187] Heartbeat received, status nominal
+2026-06-30 09:14:36 WARN [MCT-0294] Signal degradation detected, level -84dBm
+2026-06-30 09:29:30 WARN [MCT-0231] Authentication failure from unknown client
+2026-06-30 09:55:50 INFO [MCT-0187] Signal degradation detected, level -91dBm
+2026-06-30 09:11:14 INFO [MCT-0187] Temperature threshold exceeded: 40C
+2026-06-30 10:49:21 INFO [MCT-0231] Handover completed successfully
+2026-06-30 10:04:33 INFO [MCT-0078] Configuration reload completed
+2026-06-30 10:48:38 ERROR [MCT-0356] Packet loss detected: 7%
+2026-06-30 10:34:18 WARN [MCT-0412] Signal degradation detected, level -105dBm
+2026-06-30 11:46:14 INFO [MCT-0078] Packet loss detected: 8%
+2026-06-30 11:41:08 INFO [MCT-0294] Temperature threshold exceeded: 74C
+2026-06-30 11:22:28 INFO [MCT-0294] Packet loss detected: 14%
+2026-06-30 11:15:57 INFO [MCT-0187] Handover completed successfully
+2026-06-30 11:28:17 INFO [MCT-0412] Heartbeat received, status nominal
+2026-06-30 11:31:24 INFO [MCT-0412] Authentication failure from unknown client
+2026-06-30 12:31:47 INFO [MCT-0187] Packet loss detected: 0%
+2026-06-30 12:43:40 WARN [MCT-0187] Temperature threshold exceeded: 52C
+2026-06-30 12:48:24 INFO [MCT-0294] Temperature threshold exceeded: 71C
+2026-06-30 12:10:17 WARN [MCT-0231] Configuration reload completed
+2026-06-30 12:59:33 INFO [MCT-0187] Authentication failure from unknown client
+2026-06-30 12:40:08 INFO [MCT-0187] Link flapping detected on backhaul interface
+2026-06-30 13:21:25 INFO [MCT-0231] Heartbeat received, status nominal
+2026-06-30 13:46:59 INFO [MCT-0294] Temperature threshold exceeded: 71C
+2026-06-30 13:14:55 INFO [MCT-0412] Temperature threshold exceeded: 58C
+Jun 30 13:06:35 host-mct-0412 netagent: WARN Temperature threshold exceeded: 66C
+2026-06-30 13:20:01 INFO [MCT-0412] Handover completed successfully
+Jun 30 13:19:40 host-mct-0187 netagent: INFO Packet loss detected: 3%
+2026-06-30 14:10:03 INFO [MCT-0356] Temperature threshold exceeded: 52C
+2026-06-30 14:13:25 INFO [MCT-0294] Temperature threshold exceeded: 41C
+2026-06-30 14:06:13 WARN [MCT-0187] Temperature threshold exceeded: 48C
+Jun 30 14:06:15 host-mct-0412 netagent: WARN Handover completed successfully
+2026-06-30 14:54:09 INFO [MCT-0294] Heartbeat received, status nominal
+2026-06-30 14:29:24 INFO [MCT-0187] Heartbeat received, status nominal
+2026-06-30 15:53:08 WARN [MCT-0078] Signal degradation detected, level -98dBm
+2026-06-30 15:35:54 WARN [MCT-0412] Authentication failure from unknown client
+2026-06-30 15:26:03 ERROR [MCT-0356] Packet loss detected: 14%
+2026-06-30 15:08:31 WARN [MCT-0187] Packet loss detected: 10%
+Jun 30 15:23:50 host-mct-0356 netagent: WARN Link flapping detected on backhaul interface
+2026-06-30 15:05:51 INFO [MCT-0231] Temperature threshold exceeded: 35C
+2026-06-30 16:40:14 INFO [MCT-0294] High CPU utilization detected: 55%
+2026-06-30 16:04:13 INFO [MCT-0294] Temperature threshold exceeded: 68C
+2026-06-30 16:35:47 INFO [MCT-0356] Heartbeat received, status nominal
+2026-06-30 16:45:31 INFO [MCT-0412] High CPU utilization detected: 68%
+Jun 30 17:26:09 host-mct-0078 netagent: WARN Configuration reload completed
+2026-06-30 17:13:04 INFO [MCT-0294] Configuration reload completed
+2026-06-30 17:08:12 INFO [MCT-0231] Signal degradation detected, level -75dBm
+2026-06-30 17:00:56 INFO [MCT-0078] High CPU utilization detected: 56%
+2026-06-30 18:22:01 INFO [MCT-0356] Handover completed successfully
+2026-06-30 18:57:22 INFO [MCT-0187] Temperature threshold exceeded: 58C
+2026-06-30 18:09:55 INFO [MCT-0356] Signal degradation detected, level -95dBm
+2026-06-30 18:47:29 INFO [MCT-0078] Packet loss detected: 12%
+2026-06-30 18:45:28 ERROR [MCT-0187] Handover completed successfully
+2026-06-30 18:46:13 ERROR [MCT-0078] Configuration reload completed
+2026-06-30 19:58:39 INFO [MCT-0412] Authentication failure from unknown client
+2026-06-30 19:04:40 INFO [MCT-0412] Packet loss detected: 5%
+2026-06-30 19:44:15 WARN [MCT-0294] Packet loss detected: 9%
+2026-06-30 19:31:46 INFO [MCT-0231] Handover completed successfully
+2026-06-30 19:36:21 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-06-30 19:38:52 WARN [MCT-0356] Handover completed successfully
+2026-06-30 20:21:15 INFO [MCT-0231] Handover completed successfully
+2026-06-30 20:57:52 INFO [MCT-0078] Packet loss detected: 4%
+2026-06-30 20:48:06 INFO [MCT-0078] Temperature threshold exceeded: 38C
+2026-06-30 21:48:35 INFO [MCT-0294] Handover completed successfully
+2026-06-30 21:44:47 WARN [MCT-0187] Temperature threshold exceeded: 57C
+2026-06-30 22:59:03 WARN [MCT-0356] Signal degradation detected, level -103dBm
+2026-06-30 22:41:05 WARN [MCT-0356] Temperature threshold exceeded: 39C
+2026-06-30 22:13:55 WARN [MCT-0187] Heartbeat received, status nominal
+2026-06-30 22:37:47 INFO [MCT-0078] Signal degradation detected, level -110dBm
+2026-06-30 22:32:12 INFO [MCT-0078] High CPU utilization detected: 76%
+2026-06-30 22:37:31 INFO [MCT-0078] Heartbeat received, status nominal
+2026-06-30 23:10:07 WARN [MCT-0187] Handover completed successfully
+2026-06-30 23:43:05 INFO [MCT-0078] Authentication failure from unknown client
+Jul 01 00:02:28 host-mct-0078 netagent: INFO Temperature threshold exceeded: 68C
+2026-07-01 00:59:39 WARN [MCT-0187] High CPU utilization detected: 58%
+2026-07-01 00:13:34 INFO [MCT-0294] Configuration reload completed
+Jul 01 00:11:06 host-mct-0294 netagent: INFO Signal degradation detected, level -65dBm
+2026-07-01 00:36:42 INFO [MCT-0231] Configuration reload completed
+2026-07-01 00:12:44 WARN [MCT-0412] Temperature threshold exceeded: 39C
+2026-07-01 01:42:36 INFO [MCT-0078] Configuration reload completed
+2026-07-01 01:14:29 INFO [MCT-0231] Link flapping detected on backhaul interface
+Jul 01 01:19:48 host-mct-0356 netagent: ERROR High CPU utilization detected: 41%
+2026-07-01 02:09:30 ERROR [MCT-0231] Authentication failure from unknown client
+2026-07-01 02:31:17 INFO [MCT-0412] Signal degradation detected, level -87dBm
+2026-07-01 02:01:26 INFO [MCT-0412] Configuration reload completed
+2026-07-01 03:52:56 INFO [MCT-0187] Signal degradation detected, level -101dBm
+2026-07-01 03:01:39 INFO [MCT-0231] Authentication failure from unknown client
+Jul 01 03:39:04 host-mct-0294 netagent: INFO Temperature threshold exceeded: 62C
+2026-07-01 03:30:53 INFO [MCT-0294] Link flapping detected on backhaul interface
+2026-07-01 04:51:50 INFO [MCT-0231] Signal degradation detected, level -102dBm
+2026-07-01 04:17:48 ERROR [MCT-0356] Handover completed successfully
+Jul 01 05:51:46 host-mct-0231 netagent: INFO Handover completed successfully
+2026-07-01 05:21:45 INFO [MCT-0231] Heartbeat received, status nominal
+Jul 01 05:03:29 host-mct-0187 netagent: WARN Temperature threshold exceeded: 53C
+2026-07-01 05:31:19 INFO [MCT-0294] Authentication failure from unknown client
+2026-07-01 05:11:22 INFO [MCT-0356] Packet loss detected: 13%
+MCT-0412 Heartbeat received, status nominal ...truncated
+2026-07-01 06:25:10 WARN [MCT-0412] Handover completed successfully
+2026-07-01 06:05:22 INFO [MCT-0187] Packet loss detected: 15%
+2026-07-01 06:17:25 INFO [MCT-0231] Heartbeat received, status nominal
+2026-07-01 07:28:37 INFO [MCT-0231] Handover completed successfully
+2026-07-01 07:16:37 INFO [MCT-0078] Packet loss detected: 8%
+2026-07-01 08:42:45 INFO [MCT-0187] Configuration reload completed
+2026-07-01 08:41:53 INFO [MCT-0294] Handover completed successfully
+2026-07-01 08:04:12 INFO [MCT-0078] Handover completed successfully
+2026-07-01 08:18:06 INFO [MCT-0078] Authentication failure from unknown client
+2026-07-01 09:30:36 INFO [MCT-0356] High CPU utilization detected: 51%
+2026-07-01 09:44:32 INFO [MCT-0078] Link flapping detected on backhaul interface
+2026-07-01 10:52:58 INFO [MCT-0078] Authentication failure from unknown client
+2026-07-01 10:32:29 WARN [MCT-0231] Packet loss detected: 2%
+2026-07-01 11:42:42 INFO [MCT-0078] Link flapping detected on backhaul interface
+Jul 01 11:44:48 host-mct-0078 netagent: INFO Packet loss detected: 14%
+Jul 01 11:05:28 host-mct-0231 netagent: ERROR Packet loss detected: 9%
+2026-07-01 12:52:52 WARN [MCT-0231] Packet loss detected: 9%
+MCT-0187 Temperature threshold exceeded: 49C ...truncated
+2026-07-01 12:28:59 INFO [MCT-0294] Configuration reload completed
+2026-07-01 12:30:20 INFO [MCT-0356] Heartbeat received, status nominal
+2026-07-01 12:19:38 INFO [MCT-0231] Heartbeat received, status nominal
+2026-07-01 12:42:27 INFO [MCT-0412] Packet loss detected: 15%
+2026-07-01 13:02:37 INFO [MCT-0294] Heartbeat received, status nominal
+2026-07-01 13:02:31 WARN [MCT-0356] High CPU utilization detected: 71%
+Jul 01 14:06:49 host-mct-0294 netagent: ERROR Authentication failure from unknown client
+Jul 01 14:44:40 host-mct-0356 netagent: INFO Authentication failure from unknown client
+2026-07-01 14:01:17 INFO [MCT-0356] Link flapping detected on backhaul interface
+2026-07-01 14:06:24 INFO [MCT-0294] Temperature threshold exceeded: 50C
+2026-07-01 14:08:00 INFO [MCT-0412] High CPU utilization detected: 74%
+2026-07-01 15:16:25 INFO [MCT-0187] Packet loss detected: 2%
+2026-07-01 15:53:04 INFO [MCT-0412] Heartbeat received, status nominal
+2026-07-01 15:40:52 INFO [MCT-0412] High CPU utilization detected: 66%
+2026-07-01 15:26:57 INFO [MCT-0078] Configuration reload completed
+2026-07-01 15:25:21 WARN [MCT-0231] Signal degradation detected, level -105dBm
+2026-07-01 16:39:06 INFO [MCT-0231] Signal degradation detected, level -60dBm
+2026-07-01 16:26:25 WARN [MCT-0412] Handover completed successfully
+Jul 01 16:44:16 host-mct-0187 netagent: INFO Packet loss detected: 0%
+2026-07-01 16:53:35 INFO [MCT-0356] Link flapping detected on backhaul interface
+2026-07-01 17:53:20 INFO [MCT-0187] Authentication failure from unknown client
+2026-07-01 17:39:51 ERROR [MCT-0412] Authentication failure from unknown client
+MCT-0356 Heartbeat received, status nominal ...truncated
+2026-07-01 18:03:07 INFO [MCT-0078] Configuration reload completed
+2026-07-01 18:23:15 INFO [MCT-0356] Authentication failure from unknown client
+2026-07-01 18:27:43 WARN [MCT-0231] High CPU utilization detected: 78%
+2026-07-01 18:15:26 ERROR [MCT-0294] Configuration reload completed
+2026-07-01 18:03:24 INFO [MCT-0412] Signal degradation detected, level -114dBm
+2026-07-01 19:37:16 INFO [MCT-0412] Link flapping detected on backhaul interface
+2026-07-01 19:03:20 WARN [MCT-0356] Link flapping detected on backhaul interface
+2026-07-01 19:31:48 INFO [MCT-0294] Packet loss detected: 9%
+2026-07-01 19:12:50 INFO [MCT-0187] Signal degradation detected, level -88dBm
+2026-07-01 20:50:08 WARN [MCT-0356] Configuration reload completed
+2026-07-01 20:40:21 INFO [MCT-0356] Temperature threshold exceeded: 35C
+Jul 01 20:07:11 host-mct-0187 netagent: INFO Configuration reload completed
+2026-07-01 20:44:42 INFO [MCT-0356] Authentication failure from unknown client
+2026-07-01 20:05:11 INFO [MCT-0231] Heartbeat received, status nominal
+2026-07-01 21:24:03 INFO [MCT-0078] Packet loss detected: 12%
+2026-07-01 21:35:08 INFO [MCT-0356] Heartbeat received, status nominal
+2026-07-01 21:59:51 INFO [MCT-0231] Configuration reload completed
+2026-07-01 21:04:09 WARN [MCT-0356] Configuration reload completed
+2026-07-01 21:21:14 INFO [MCT-0356] Authentication failure from unknown client
+2026-07-01 21:52:40 INFO [MCT-0294] Link flapping detected on backhaul interface
+2026-07-01 22:48:14 INFO [MCT-0078] Link flapping detected on backhaul interface
+Jul 01 22:16:19 host-mct-0356 netagent: INFO Link flapping detected on backhaul interface
+2026-07-01 22:07:08 ERROR [MCT-0231] Configuration reload completed
+2026-07-01 22:46:52 ERROR [MCT-0412] Handover completed successfully
+Jul 01 22:41:41 host-mct-0294 netagent: INFO Configuration reload completed
+2026-07-01 22:34:24 INFO [MCT-0412] Heartbeat received, status nominal
+2026-07-01 23:50:24 ERROR [MCT-0412] Signal degradation detected, level -99dBm
+2026-07-01 23:50:14 INFO [MCT-0412] Packet loss detected: 8%
+2026-07-02 00:54:14 WARN [MCT-0294] Signal degradation detected, level -113dBm
+2026-07-02 00:55:25 INFO [MCT-0078] Packet loss detected: 13%
+2026-07-02 00:17:16 INFO [MCT-0187] Temperature threshold exceeded: 62C
+2026-07-02 01:56:23 INFO [MCT-0412] Handover completed successfully
+2026-07-02 01:06:00 INFO [MCT-0412] Temperature threshold exceeded: 73C
+MCT-0356 Packet loss detected: 13% ...truncated
+2026-07-02 02:49:09 WARN [MCT-0412] Signal degradation detected, level -96dBm
+2026-07-02 02:17:53 INFO [MCT-0231] Configuration reload completed
+2026-07-02 02:38:34 WARN [MCT-0078] Authentication failure from unknown client
+2026-07-02 02:53:35 INFO [MCT-0187] Handover completed successfully
+Jul 02 02:09:07 host-mct-0231 netagent: ERROR Packet loss detected: 5%
+2026-07-02 02:13:11 INFO [MCT-0412] Packet loss detected: 6%
+2026-07-02 03:52:07 INFO [MCT-0231] High CPU utilization detected: 96%
+2026-07-02 03:24:29 INFO [MCT-0412] Heartbeat received, status nominal
+2026-07-02 04:35:05 WARN [MCT-0231] High CPU utilization detected: 64%
+2026-07-02 04:15:57 INFO [MCT-0078] Temperature threshold exceeded: 40C
+2026-07-02 05:50:48 WARN [MCT-0356] Packet loss detected: 10%
+2026-07-02 05:20:53 INFO [MCT-0412] Heartbeat received, status nominal
+2026-07-02 05:58:11 INFO [MCT-0356] Link flapping detected on backhaul interface
+2026-07-02 05:21:01 ERROR [MCT-0231] Signal degradation detected, level -88dBm
+2026-07-02 06:57:41 INFO [MCT-0231] Temperature threshold exceeded: 40C
+2026-07-02 06:18:00 WARN [MCT-0187] Packet loss detected: 8%
+2026-07-02 07:33:39 INFO [MCT-0231] Packet loss detected: 13%
+2026-07-02 07:35:09 INFO [MCT-0294] Authentication failure from unknown client
+2026-07-02 07:14:34 INFO [MCT-0412] Packet loss detected: 3%
+2026-07-02 07:42:41 INFO [MCT-0078] Heartbeat received, status nominal
+2026-07-02 07:54:04 INFO [MCT-0356] Authentication failure from unknown client
+2026-07-02 08:27:56 WARN [MCT-0187] Temperature threshold exceeded: 75C
+2026-07-02 08:05:35 WARN [MCT-0294] Temperature threshold exceeded: 64C
+2026-07-02 09:29:31 INFO [MCT-0231] Heartbeat received, status nominal
+2026-07-02 09:11:50 INFO [MCT-0412] Packet loss detected: 4%
+2026-07-02 09:45:37 INFO [MCT-0412] Configuration reload completed
+2026-07-02 09:21:32 INFO [MCT-0356] Handover completed successfully
+2026-07-02 10:52:35 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-07-02 10:08:00 WARN [MCT-0412] Configuration reload completed
+Jul 02 10:36:01 host-mct-0078 netagent: ERROR Signal degradation detected, level -111dBm
+MCT-0356 High CPU utilization detected: 48% ...truncated
+2026-07-02 11:10:58 INFO [MCT-0412] Temperature threshold exceeded: 52C
+2026-07-02 11:33:41 ERROR [MCT-0356] Packet loss detected: 14%
+2026-07-02 11:26:04 INFO [MCT-0187] Packet loss detected: 0%
+MCT-0294 Signal degradation detected, level -110dBm ...truncated
+2026-07-02 12:11:54 INFO [MCT-0412] Heartbeat received, status nominal
+2026-07-02 13:56:02 WARN [MCT-0078] High CPU utilization detected: 95%
+2026-07-02 13:12:02 INFO [MCT-0187] Heartbeat received, status nominal
+2026-07-02 14:16:57 WARN [MCT-0356] Heartbeat received, status nominal
+Jul 02 14:51:41 host-mct-0187 netagent: INFO Packet loss detected: 6%
+Jul 02 15:08:38 host-mct-0294 netagent: INFO Handover completed successfully
+2026-07-02 15:32:59 INFO [MCT-0078] Handover completed successfully
+2026-07-02 15:49:04 INFO [MCT-0078] Temperature threshold exceeded: 57C
+2026-07-02 15:04:29 WARN [MCT-0187] High CPU utilization detected: 90%
+MCT-0187 Authentication failure from unknown client ...truncated
+Jul 02 16:47:27 host-mct-0231 netagent: INFO Packet loss detected: 9%
+Jul 02 16:12:35 host-mct-0412 netagent: INFO Configuration reload completed
+2026-07-02 16:54:19 INFO [MCT-0078] Configuration reload completed
+2026-07-02 16:59:17 WARN [MCT-0356] Authentication failure from unknown client
+2026-07-02 16:25:10 INFO [MCT-0294] Configuration reload completed
+Jul 02 17:06:02 host-mct-0294 netagent: INFO Link flapping detected on backhaul interface
+2026-07-02 17:05:06 INFO [MCT-0231] Packet loss detected: 0%
+2026-07-02 17:45:28 INFO [MCT-0294] Signal degradation detected, level -72dBm
+2026-07-02 17:45:39 INFO [MCT-0356] High CPU utilization detected: 92%
+Jul 02 18:42:08 host-mct-0231 netagent: INFO Temperature threshold exceeded: 71C
+2026-07-02 18:00:10 WARN [MCT-0231] Signal degradation detected, level -110dBm
+2026-07-02 19:51:41 INFO [MCT-0294] Link flapping detected on backhaul interface
+2026-07-02 19:02:53 INFO [MCT-0294] Handover completed successfully
+2026-07-02 19:59:22 WARN [MCT-0231] Temperature threshold exceeded: 49C
+2026-07-02 20:43:39 INFO [MCT-0294] Link flapping detected on backhaul interface
+2026-07-02 20:07:00 INFO [MCT-0412] Configuration reload completed
+Jul 02 20:44:48 host-mct-0412 netagent: INFO Heartbeat received, status nominal
+Jul 02 20:21:56 host-mct-0078 netagent: INFO Configuration reload completed
+2026-07-02 20:36:21 INFO [MCT-0078] Temperature threshold exceeded: 37C
+2026-07-02 21:36:00 INFO [MCT-0412] Authentication failure from unknown client
+2026-07-02 21:45:28 INFO [MCT-0356] Signal degradation detected, level -66dBm
+2026-07-02 21:43:08 WARN [MCT-0078] High CPU utilization detected: 52%
+2026-07-02 21:23:55 INFO [MCT-0078] Signal degradation detected, level -90dBm
+2026-07-02 21:21:20 INFO [MCT-0187] Configuration reload completed
+2026-07-02 22:16:08 WARN [MCT-0294] Configuration reload completed
+2026-07-02 22:40:11 INFO [MCT-0231] Configuration reload completed
+2026-07-02 22:04:00 WARN [MCT-0231] Signal degradation detected, level -79dBm
+2026-07-02 22:40:48 ERROR [MCT-0231] Packet loss detected: 7%
+2026-07-02 22:05:24 INFO [MCT-0231] High CPU utilization detected: 48%
+Jul 02 23:21:48 host-mct-0356 netagent: WARN Packet loss detected: 10%
+2026-07-02 23:05:10 INFO [MCT-0187] Authentication failure from unknown client
+2026-07-02 23:26:42 WARN [MCT-0187] Configuration reload completed
+2026-07-02 23:11:04 INFO [MCT-0412] Handover completed successfully
+2026-07-03 00:05:51 INFO [MCT-0231] Configuration reload completed
+2026-07-03 00:44:10 INFO [MCT-0356] Configuration reload completed
+2026-07-03 00:46:00 INFO [MCT-0356] Heartbeat received, status nominal
+2026-07-03 00:21:35 INFO [MCT-0294] Temperature threshold exceeded: 64C
+2026-07-03 00:06:24 INFO [MCT-0078] Signal degradation detected, level -70dBm
+Jul 03 01:04:35 host-mct-0187 netagent: ERROR Configuration reload completed
+2026-07-03 01:17:21 ERROR [MCT-0412] Link flapping detected on backhaul interface
+2026-07-03 01:10:00 INFO [MCT-0356] Packet loss detected: 4%
+2026-07-03 01:08:42 ERROR [MCT-0187] Signal degradation detected, level -99dBm
+MCT-0294 Packet loss detected: 13% ...truncated
+2026-07-03 01:36:38 WARN [MCT-0294] Signal degradation detected, level -72dBm
+2026-07-03 02:17:59 WARN [MCT-0231] Configuration reload completed
+Jul 03 02:22:54 host-mct-0356 netagent: ERROR Heartbeat received, status nominal
+2026-07-03 02:32:05 INFO [MCT-0187] Signal degradation detected, level -89dBm
+Jul 03 03:45:50 host-mct-0294 netagent: INFO Handover completed successfully
+2026-07-03 03:39:34 INFO [MCT-0231] Heartbeat received, status nominal
+2026-07-03 04:19:24 WARN [MCT-0356] Signal degradation detected, level -60dBm
+2026-07-03 04:16:15 WARN [MCT-0231] Packet loss detected: 12%
+2026-07-03 05:05:51 WARN [MCT-0412] Heartbeat received, status nominal
+Jul 03 05:56:23 host-mct-0412 netagent: ERROR Authentication failure from unknown client
+2026-07-03 05:24:14 WARN [MCT-0231] Configuration reload completed
+Jul 03 06:37:18 host-mct-0294 netagent: WARN Link flapping detected on backhaul interface
+2026-07-03 06:12:43 INFO [MCT-0356] High CPU utilization detected: 54%
+2026-07-03 07:38:24 INFO [MCT-0078] High CPU utilization detected: 94%
+Jul 03 07:05:18 host-mct-0231 netagent: ERROR Link flapping detected on backhaul interface
+2026-07-03 07:21:41 INFO [MCT-0078] Temperature threshold exceeded: 44C
+2026-07-03 07:40:56 ERROR [MCT-0412] Packet loss detected: 3%
+2026-07-03 08:40:15 WARN [MCT-0187] Heartbeat received, status nominal
+Jul 03 08:35:21 host-mct-0187 netagent: WARN Configuration reload completed
+2026-07-03 08:03:23 INFO [MCT-0078] High CPU utilization detected: 56%
+2026-07-03 08:04:05 WARN [MCT-0187] Temperature threshold exceeded: 68C
+2026-07-03 08:46:17 INFO [MCT-0294] Handover completed successfully
+Jul 03 09:37:45 host-mct-0356 netagent: WARN Link flapping detected on backhaul interface
+Jul 03 09:15:27 host-mct-0294 netagent: INFO Handover completed successfully
+2026-07-03 09:49:32 INFO [MCT-0412] Heartbeat received, status nominal
+2026-07-03 09:18:23 INFO [MCT-0294] Signal degradation detected, level -79dBm
+2026-07-03 09:11:48 INFO [MCT-0294] Configuration reload completed
+2026-07-03 10:07:54 ERROR [MCT-0187] Signal degradation detected, level -86dBm
+MCT-0078 Authentication failure from unknown client ...truncated
+2026-07-03 10:41:34 INFO [MCT-0294] High CPU utilization detected: 97%
+2026-07-03 10:49:20 WARN [MCT-0294] High CPU utilization detected: 91%
+2026-07-03 10:42:49 INFO [MCT-0187] Heartbeat received, status nominal
+2026-07-03 11:33:52 INFO [MCT-0356] Configuration reload completed
+2026-07-03 11:05:58 ERROR [MCT-0356] Link flapping detected on backhaul interface
+2026-07-03 12:57:11 INFO [MCT-0078] Packet loss detected: 8%
+2026-07-03 12:56:43 INFO [MCT-0078] Heartbeat received, status nominal
+2026-07-03 12:50:21 WARN [MCT-0356] Configuration reload completed
+2026-07-03 12:27:25 INFO [MCT-0412] Authentication failure from unknown client
+2026-07-03 13:52:02 ERROR [MCT-0078] Temperature threshold exceeded: 63C
+Jul 03 13:20:41 host-mct-0294 netagent: INFO Signal degradation detected, level -113dBm
+2026-07-03 14:08:04 INFO [MCT-0078] Temperature threshold exceeded: 47C
+2026-07-03 14:19:14 ERROR [MCT-0412] Heartbeat received, status nominal
+2026-07-03 14:44:05 INFO [MCT-0078] Configuration reload completed
+2026-07-03 15:45:09 INFO [MCT-0294] Authentication failure from unknown client
+2026-07-03 15:54:31 WARN [MCT-0078] Temperature threshold exceeded: 58C
+2026-07-03 15:43:13 ERROR [MCT-0078] Configuration reload completed
+2026-07-03 15:12:57 INFO [MCT-0412] Configuration reload completed
+2026-07-03 16:14:08 INFO [MCT-0294] Authentication failure from unknown client
+2026-07-03 16:58:03 INFO [MCT-0231] Handover completed successfully
+2026-07-03 16:48:32 WARN [MCT-0231] High CPU utilization detected: 42%
+2026-07-03 17:06:22 INFO [MCT-0356] Packet loss detected: 5%
+2026-07-03 17:42:50 WARN [MCT-0356] Authentication failure from unknown client
+MCT-0356 Link flapping detected on backhaul interface ...truncated
+2026-07-03 18:10:58 WARN [MCT-0187] Signal degradation detected, level -75dBm
+2026-07-03 18:22:35 ERROR [MCT-0187] Configuration reload completed
+2026-07-03 18:25:03 INFO [MCT-0294] Temperature threshold exceeded: 38C
+2026-07-03 19:04:54 INFO [MCT-0187] Packet loss detected: 15%
+2026-07-03 19:00:31 INFO [MCT-0187] High CPU utilization detected: 75%
+2026-07-03 19:09:00 WARN [MCT-0294] Heartbeat received, status nominal
+2026-07-03 19:32:50 INFO [MCT-0231] Authentication failure from unknown client
+2026-07-03 19:46:17 WARN [MCT-0294] Signal degradation detected, level -92dBm
+2026-07-03 20:05:27 ERROR [MCT-0294] Link flapping detected on backhaul interface
+2026-07-03 20:01:36 ERROR [MCT-0294] Heartbeat received, status nominal
+2026-07-03 21:31:22 WARN [MCT-0412] Signal degradation detected, level -85dBm
+2026-07-03 21:27:10 INFO [MCT-0187] Heartbeat received, status nominal
+2026-07-03 21:05:09 INFO [MCT-0078] High CPU utilization detected: 55%
+2026-07-03 21:41:29 INFO [MCT-0412] Packet loss detected: 5%
+2026-07-03 21:14:05 WARN [MCT-0356] Configuration reload completed
+2026-07-03 22:36:33 INFO [MCT-0078] Handover completed successfully
+2026-07-03 22:59:13 ERROR [MCT-0078] Link flapping detected on backhaul interface
+2026-07-03 22:21:19 INFO [MCT-0356] Packet loss detected: 10%
+2026-07-03 22:09:02 INFO [MCT-0231] Heartbeat received, status nominal
+2026-07-03 23:18:36 INFO [MCT-0294] Link flapping detected on backhaul interface
+2026-07-03 23:29:25 INFO [MCT-0412] Packet loss detected: 15%
+Jul 03 23:28:37 host-mct-0412 netagent: INFO Link flapping detected on backhaul interface
+2026-07-03 23:44:02 INFO [MCT-0356] Temperature threshold exceeded: 61C
+Jul 03 23:14:30 host-mct-0078 netagent: INFO Authentication failure from unknown client
+2026-07-04 00:07:56 INFO [MCT-0231] Temperature threshold exceeded: 59C
+2026-07-04 00:44:23 INFO [MCT-0231] Signal degradation detected, level -104dBm
+2026-07-04 00:29:26 INFO [MCT-0187] Authentication failure from unknown client
+2026-07-04 00:39:54 INFO [MCT-0412] Temperature threshold exceeded: 57C
+2026-07-04 00:15:19 ERROR [MCT-0356] Link flapping detected on backhaul interface
+2026-07-04 01:50:57 INFO [MCT-0231] Heartbeat received, status nominal
+2026-07-04 01:53:45 ERROR [MCT-0187] Link flapping detected on backhaul interface
+2026-07-04 01:56:26 INFO [MCT-0294] Packet loss detected: 5%
+MCT-0231 Configuration reload completed ...truncated
+Jul 04 02:49:56 host-mct-0078 netagent: INFO Link flapping detected on backhaul interface
+2026-07-04 02:28:08 INFO [MCT-0412] Configuration reload completed
+2026-07-04 02:57:54 INFO [MCT-0294] High CPU utilization detected: 80%
+2026-07-04 02:08:54 WARN [MCT-0412] Signal degradation detected, level -100dBm
+2026-07-04 02:54:19 INFO [MCT-0356] Heartbeat received, status nominal
+2026-07-04 02:09:57 WARN [MCT-0231] Temperature threshold exceeded: 42C
+2026-07-04 03:54:25 WARN [MCT-0294] Packet loss detected: 6%
+Jul 04 03:40:43 host-mct-0294 netagent: WARN Signal degradation detected, level -80dBm
+2026-07-04 03:45:23 INFO [MCT-0294] High CPU utilization detected: 84%
+Jul 04 03:04:14 host-mct-0231 netagent: ERROR Packet loss detected: 9%
+2026-07-04 03:53:26 INFO [MCT-0187] Configuration reload completed
+2026-07-04 04:16:26 INFO [MCT-0187] Heartbeat received, status nominal
+2026-07-04 04:32:47 INFO [MCT-0356] Authentication failure from unknown client
+2026-07-04 04:20:45 WARN [MCT-0078] Configuration reload completed
+Jul 04 04:09:56 host-mct-0231 netagent: WARN Heartbeat received, status nominal
+2026-07-04 05:16:12 ERROR [MCT-0356] Link flapping detected on backhaul interface
+2026-07-04 05:50:50 WARN [MCT-0412] Signal degradation detected, level -105dBm
+2026-07-04 06:28:48 INFO [MCT-0187] Configuration reload completed
+2026-07-04 06:00:08 INFO [MCT-0187] Temperature threshold exceeded: 41C
+2026-07-04 06:14:01 INFO [MCT-0231] Link flapping detected on backhaul interface
+Jul 04 06:42:57 host-mct-0231 netagent: INFO Handover completed successfully
+2026-07-04 07:39:39 INFO [MCT-0356] Temperature threshold exceeded: 38C
+2026-07-04 07:13:03 INFO [MCT-0294] Configuration reload completed
+2026-07-04 07:15:01 INFO [MCT-0187] Configuration reload completed
+2026-07-04 08:51:58 WARN [MCT-0078] Heartbeat received, status nominal
+2026-07-04 08:18:03 WARN [MCT-0187] Signal degradation detected, level -87dBm
+2026-07-04 08:29:46 WARN [MCT-0412] Heartbeat received, status nominal
+2026-07-04 08:26:06 INFO [MCT-0294] Configuration reload completed
+2026-07-04 08:34:55 ERROR [MCT-0187] Configuration reload completed
+2026-07-04 08:11:09 INFO [MCT-0231] Signal degradation detected, level -64dBm
+2026-07-04 09:45:16 ERROR [MCT-0294] Configuration reload completed
+Jul 04 09:50:11 host-mct-0231 netagent: INFO Heartbeat received, status nominal
+2026-07-04 09:15:44 INFO [MCT-0231] Packet loss detected: 1%
+2026-07-04 09:29:54 INFO [MCT-0231] Handover completed successfully
+2026-07-04 09:06:37 ERROR [MCT-0294] Link flapping detected on backhaul interface
+2026-07-04 09:31:06 INFO [MCT-0231] Configuration reload completed
+2026-07-04 10:10:01 INFO [MCT-0187] Link flapping detected on backhaul interface
+2026-07-04 10:20:43 WARN [MCT-0078] Authentication failure from unknown client
+2026-07-04 10:12:18 INFO [MCT-0187] Handover completed successfully
+Jul 04 10:59:21 host-mct-0412 netagent: INFO Handover completed successfully
+2026-07-04 10:43:24 WARN [MCT-0412] Temperature threshold exceeded: 55C
+2026-07-04 11:16:39 WARN [MCT-0356] Configuration reload completed
+2026-07-04 11:47:20 INFO [MCT-0412] Link flapping detected on backhaul interface
+2026-07-04 11:10:58 INFO [MCT-0187] Configuration reload completed
+2026-07-04 11:09:51 INFO [MCT-0231] Signal degradation detected, level -74dBm
+2026-07-04 11:07:04 INFO [MCT-0294] Authentication failure from unknown client
+2026-07-04 12:14:27 INFO [MCT-0356] Configuration reload completed
+2026-07-04 12:02:27 INFO [MCT-0187] Temperature threshold exceeded: 74C
+2026-07-04 12:21:06 INFO [MCT-0412] Heartbeat received, status nominal
+Jul 04 12:34:54 host-mct-0412 netagent: WARN Configuration reload completed
+2026-07-04 12:53:11 WARN [MCT-0231] Temperature threshold exceeded: 67C
+Jul 04 12:09:55 host-mct-0412 netagent: INFO Authentication failure from unknown client
+MCT-0412 Packet loss detected: 9% ...truncated
+2026-07-04 13:53:53 INFO [MCT-0187] Signal degradation detected, level -65dBm
+2026-07-04 14:15:53 INFO [MCT-0356] Temperature threshold exceeded: 59C
+2026-07-04 14:47:19 WARN [MCT-0356] Heartbeat received, status nominal
+2026-07-04 14:07:39 INFO [MCT-0187] Authentication failure from unknown client
+2026-07-04 14:19:44 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-07-04 14:18:46 INFO [MCT-0231] Packet loss detected: 2%
+2026-07-04 14:28:09 WARN [MCT-0412] Authentication failure from unknown client
+2026-07-04 15:41:10 INFO [MCT-0231] High CPU utilization detected: 87%
+2026-07-04 15:27:26 INFO [MCT-0356] Configuration reload completed
+2026-07-04 15:47:10 INFO [MCT-0187] High CPU utilization detected: 65%
+2026-07-04 15:02:20 WARN [MCT-0078] Link flapping detected on backhaul interface
+2026-07-04 15:59:22 INFO [MCT-0231] Configuration reload completed
+2026-07-04 15:49:39 INFO [MCT-0412] Handover completed successfully
+2026-07-04 16:54:14 INFO [MCT-0187] Packet loss detected: 12%
+Jul 04 16:13:52 host-mct-0187 netagent: INFO Heartbeat received, status nominal
+2026-07-04 16:58:51 WARN [MCT-0412] Authentication failure from unknown client
+2026-07-04 16:19:49 INFO [MCT-0412] Heartbeat received, status nominal
+Jul 04 16:45:38 host-mct-0187 netagent: INFO Packet loss detected: 11%
+Jul 04 17:38:46 host-mct-0078 netagent: WARN Packet loss detected: 12%
+2026-07-04 17:31:24 INFO [MCT-0356] Signal degradation detected, level -88dBm
+2026-07-04 17:00:40 WARN [MCT-0187] Packet loss detected: 7%
+2026-07-04 17:08:29 INFO [MCT-0412] Authentication failure from unknown client
+2026-07-04 17:26:37 WARN [MCT-0412] High CPU utilization detected: 84%
+2026-07-04 18:43:01 ERROR [MCT-0078] Configuration reload completed
+2026-07-04 18:34:24 WARN [MCT-0356] Temperature threshold exceeded: 41C
+2026-07-04 18:19:39 INFO [MCT-0187] Configuration reload completed
+2026-07-04 19:47:19 WARN [MCT-0356] Signal degradation detected, level -87dBm
+2026-07-04 19:26:27 INFO [MCT-0412] Link flapping detected on backhaul interface
+2026-07-04 20:35:50 INFO [MCT-0231] Link flapping detected on backhaul interface
+2026-07-04 20:39:54 INFO [MCT-0078] Authentication failure from unknown client
+2026-07-04 20:54:19 INFO [MCT-0412] Handover completed successfully
+2026-07-04 20:37:34 WARN [MCT-0078] Heartbeat received, status nominal
+Jul 04 20:00:50 host-mct-0294 netagent: INFO Packet loss detected: 10%
+2026-07-04 20:53:56 ERROR [MCT-0231] Configuration reload completed
+2026-07-04 21:38:57 INFO [MCT-0412] Packet loss detected: 8%
+2026-07-04 21:49:14 INFO [MCT-0231] Packet loss detected: 1%
+2026-07-04 21:42:52 INFO [MCT-0294] High CPU utilization detected: 78%
+Jul 04 21:06:35 host-mct-0078 netagent: INFO High CPU utilization detected: 49%
+2026-07-04 22:13:02 INFO [MCT-0231] Authentication failure from unknown client
+2026-07-04 22:22:41 INFO [MCT-0412] Temperature threshold exceeded: 41C
+2026-07-04 23:34:42 WARN [MCT-0356] Link flapping detected on backhaul interface
+Jul 04 23:58:46 host-mct-0356 netagent: ERROR Heartbeat received, status nominal
+2026-07-04 23:01:07 INFO [MCT-0231] High CPU utilization detected: 63%
+Jul 05 00:16:08 host-mct-0294 netagent: INFO Signal degradation detected, level -90dBm
+2026-07-05 00:57:59 INFO [MCT-0412] Temperature threshold exceeded: 37C
+Jul 05 00:07:20 host-mct-0187 netagent: ERROR Authentication failure from unknown client
+2026-07-05 00:11:54 INFO [MCT-0187] Signal degradation detected, level -94dBm
+2026-07-05 01:31:19 INFO [MCT-0294] Authentication failure from unknown client
+2026-07-05 01:38:27 INFO [MCT-0187] Heartbeat received, status nominal
+2026-07-05 02:08:18 INFO [MCT-0231] Temperature threshold exceeded: 45C
+Jul 05 02:25:08 host-mct-0187 netagent: INFO Heartbeat received, status nominal
+2026-07-05 02:09:40 ERROR [MCT-0078] Handover completed successfully
+2026-07-05 02:20:45 INFO [MCT-0412] Packet loss detected: 9%
+2026-07-05 02:08:45 WARN [MCT-0294] Heartbeat received, status nominal
+2026-07-05 03:28:04 INFO [MCT-0231] Signal degradation detected, level -82dBm
+2026-07-05 03:05:16 INFO [MCT-0412] Link flapping detected on backhaul interface
+2026-07-05 03:49:09 INFO [MCT-0294] Packet loss detected: 3%
+2026-07-05 03:07:22 INFO [MCT-0356] Handover completed successfully
+2026-07-05 03:31:32 INFO [MCT-0187] High CPU utilization detected: 47%
+2026-07-05 03:44:12 INFO [MCT-0231] Packet loss detected: 1%
+2026-07-05 04:56:11 WARN [MCT-0412] Packet loss detected: 15%
+2026-07-05 04:00:18 WARN [MCT-0187] Authentication failure from unknown client
+2026-07-05 04:44:19 INFO [MCT-0356] High CPU utilization detected: 86%
+2026-07-05 04:03:06 INFO [MCT-0412] Heartbeat received, status nominal
+2026-07-05 04:31:05 WARN [MCT-0356] Handover completed successfully
+Jul 05 04:19:14 host-mct-0231 netagent: INFO Authentication failure from unknown client
+2026-07-05 05:57:21 INFO [MCT-0294] Signal degradation detected, level -71dBm
+2026-07-05 05:21:30 INFO [MCT-0412] Signal degradation detected, level -81dBm
+2026-07-05 05:05:34 INFO [MCT-0078] Packet loss detected: 5%
+2026-07-05 05:17:47 ERROR [MCT-0356] Packet loss detected: 14%
+2026-07-05 05:10:35 ERROR [MCT-0356] Temperature threshold exceeded: 66C
