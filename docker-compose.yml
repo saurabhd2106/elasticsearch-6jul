@@ -1,0 +1,43 @@
+# Loads Omantel training data into an existing Elasticsearch instance.
+# Start ES first: cd ../workspace-es-kibana/setup-es-kibana && docker compose up -d
+#
+# Optional: attach to the ES compose network instead of host.docker.internal:
+#   networks:
+#     elastic:
+#       external: true
+#       name: setup-es-kibana_elastic
+# Then set ELASTICSEARCH_URL=http://elasticsearch:9200
+
+services:
+  data-loader:
+    image: alpine:3.20
+    container_name: omantel-data-loader
+    restart: "no"
+    environment:
+      - ELASTICSEARCH_URL=${ELASTICSEARCH_URL:-http://host.docker.internal:9200}
+      - FORCE_RECREATE=${FORCE_RECREATE:-true}
+    volumes:
+      - .:/data:ro
+      - ./scripts/load-data.sh:/scripts/load-data.sh:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    command: >
+      sh -c "apk add --no-cache curl jq > /dev/null &&
+             sh /scripts/load-data.sh"
+
+  filebeat:
+    image: docker.elastic.co/beats/filebeat:9.4.2
+    container_name: omantel-filebeat
+    user: root
+    restart: unless-stopped
+    environment:
+      - ELASTICSEARCH_HOSTS=${ELASTICSEARCH_HOSTS:-http://host.docker.internal:9200}
+    volumes:
+      - ./filebeat/filebeat.yml:/usr/share/filebeat/filebeat.yml:ro
+      - ./supplementary_logs/02_network_logs_raw.log:/var/log/omantel/network_logs_raw.log:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      data-loader:
+        condition: service_completed_successfully
+    command: filebeat -e --strict.perms=false

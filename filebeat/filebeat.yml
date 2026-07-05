@@ -1,0 +1,15 @@
+filebeat.inputs:
+  - type: filestream
+    id: omantel-raw-logs
+    enabled: true
+    paths:
+      - /var/log/omantel/network_logs_raw.log
+
+output.elasticsearch:
+  hosts: ["${ELASTICSEARCH_HOSTS}"]
+  index: "network-logs-raw-lab1"
+
+setup.ilm.enabled: false
+setup.template.enabled: true
+setup.template.name: "network-logs-raw-lab1"
+setup.template.pattern: "network-logs-raw-lab1"
